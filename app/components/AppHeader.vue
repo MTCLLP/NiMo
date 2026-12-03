@@ -168,6 +168,20 @@ const isResourcesOpen = ref(false);
                   />
                   <span>Educational Videos</span>
                 </NuxtLink>
+                <NuxtLink
+                  to="/testimonials"
+                  @click="isResourcesOpen = false"
+                  class="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-slate-50 hover:text-primary transition-colors"
+                >
+                  <img
+                    width="16"
+                    height="16"
+                    src="/sidebar/icon-treatment-techniques-dr-nihar-modi.svg"
+                    class="w-4 h-4 opacity-70"
+                    alt="Testimonials"
+                  />
+                  <span>Testimonials</span>
+                </NuxtLink>
               </div>
             </div>
           </div>
@@ -293,7 +307,6 @@ const isResourcesOpen = ref(false);
           />
           Procedures
         </NuxtLink>
-        <!-- Deactivated for NMC compliance:
         <NuxtLink
           to="/testimonials"
           @click="isSidebarOpen = false"
@@ -306,7 +319,6 @@ const isResourcesOpen = ref(false);
           />
           Testimonials
         </NuxtLink>
-        -->
         <NuxtLink
           to="/faqs"
           @click="isSidebarOpen = false"

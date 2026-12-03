@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-10-13
+draft: false
 description: Injured and feeling anxious, depressed, or disconnected? Explore the psychological impact of sports injuries, kinesiophobia, and proven mental recovery strategies.
 image: /blog/mental-health-after-sports-injuries.webp
 imageAlt: Athlete sitting on gym floor reflecting on the psychological emotional challenges of sports injury rehabilitation

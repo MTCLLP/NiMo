@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-08-07
+draft: false
 description: A clear, plain-language explanation of meniscus tears, causes, symptoms, grades of severity, and how they are treated, from physiotherapy to arthroscopic surgery.
 image: /blog/meniscus-tear.webp
 imageAlt: Cross-section illustration of the knee showing the meniscus

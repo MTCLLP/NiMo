@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Orthopaedics
 date: 2026-10-02
+draft: false
 description: Unsure whether you need a knee arthroscopy or a knee replacement? Compare keyhole surgery and joint replacement across indications, recovery times, and outcomes.
 image: /blog/knee-replacement-vs-arthroscopy.webp
 imageAlt: Comparison between minimally invasive knee arthroscopy and total knee replacement surgery

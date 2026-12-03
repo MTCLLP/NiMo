@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-08-14
+draft: false
 description: Not every sports injury needs surgery, but some do. This guide helps active patients understand when to seek specialist care from an orthopaedic sports surgeon in Mumbai.
 image: /blog/orthopaedic-consultation.webp
 imageAlt: Doctor examining a patient's knee during a consultation

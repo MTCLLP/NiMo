@@ -5,7 +5,7 @@ const route = useRoute()
 const router = useRouter()
 
 const { data: posts } = await useAsyncData("blog-posts", () =>
-  queryCollection("blog").order("date", "DESC").all(),
+  queryCollection("blog").where("draft", "=", false).order("date", "DESC").all(),
 );
 
 // Helper: extract the last path segment as the URL slug

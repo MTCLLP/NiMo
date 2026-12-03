@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-09-25
+draft: false
 description: Fuel your recovery after surgery or sports injury. Discover the optimal protein targets, collagen protocols, bone-building micronutrients, and anti-inflammatory strategies.
 image: /blog/nutrition-for-faster-orthopaedic-recovery.webp
 imageAlt: Nutrition and dietary essentials for musculoskeletal healing showing protein sources, citrus, and leafy greens

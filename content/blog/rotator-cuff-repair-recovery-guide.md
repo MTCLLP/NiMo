@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: '2026-11-13'
+draft: false
 description: Comprehensive patient recovery guide for rotator cuff repair surgery by Dr. Nihar Modi. Learn sling duration, 4-phase physical therapy, sleep tips, and return to sports.
 image: /blog/rotator-cuff-repair-recovery.webp
 imageAlt: Patient undergoing structured physical therapy rehabilitation and recovery following arthroscopic rotator cuff repair surgery

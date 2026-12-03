@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-08-18
+draft: false
 description: Rotator cuff injuries are among the most common shoulder problems in athletes. Learn what causes them, how they feel, and what your treatment options are.
 image: /blog/rotator-cuff-injury.webp
 imageAlt: Illustration showing the rotator cuff muscles of the shoulder

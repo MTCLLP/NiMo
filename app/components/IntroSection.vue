@@ -45,7 +45,7 @@ onMounted(() => {
         <!-- Right Text -->
         <div class="w-full md:w-2/3">
           <p class="text-xl md:text-[1.65rem] text-gray-800 leading-[1.6] mb-8 font-light intro-text-reveal">
-            I am an Orthopaedic Surgeon with a special interest in <span class="text-primary font-medium">sports injuries, arthroscopy, and joint replacement surgery.</span>
+            I am an Orthopedic (Orthopaedic) &amp; Sports Surgeon in Bandra and Mumbai with a special interest in <span class="text-primary font-medium">sports injuries, arthroscopy, and joint preservation &amp; replacement surgery.</span>
           </p>
           
           <div class="w-16 h-[2px] bg-slate-200 mb-8 intro-text-reveal"></div>

@@ -1,12 +1,12 @@
 <script setup lang="ts">
 // Home page
 useHead({
-  title: "Orthopaedic & Sports Surgeon in Bandra & Mumbai | Dr. Nihar Modi",
+  title: "Orthopedic & Sports Surgeon in Bandra & Mumbai | Dr. Nihar Modi",
   meta: [
     {
       name: "description",
       content:
-        "Consult Dr. Nihar Modi, Orthopaedic & Sports Surgeon in Bandra West & Santacruz West. Specialist care for knee pain, ACL tears, shoulder injuries & joint preservation. Call/WhatsApp +91 98330 66702.",
+        "Consult Dr. Nihar Modi (Dr. Modi), Orthopedic (Orthopaedic) & Sports Surgeon in Bandra West & Santacruz West, Mumbai. Specialist care for knee pain, ACL tears, shoulder injuries & joint preservation at Holy Family & Lilavati Hospital. Call +91 98330 66702.",
     },
   ],
 });
@@ -14,9 +14,9 @@ useHead({
 useSchemaOrg([
   defineWebPage(),
   defineQuestion({
-    name: "Where does Dr. Nihar Modi consult in Mumbai?",
+    name: "Where does Dr. Nihar Modi consult in Bandra and Mumbai?",
     acceptedAnswer:
-      "Dr. Nihar Modi conducts consultations at Santacruz West and is attached as a specialist orthopaedic and sports surgeon to Lilavati Hospital (Bandra West), P. D. Hinduja Hospital (Mahim), and Apollo Spectra Hospitals (Santacruz and Tardeo).",
+      "Dr. Nihar Modi conducts outpatient consultations at the Santacruz West / Khar corridor and is attached as a specialist orthopedic and sports surgeon in Bandra West at Holy Family Hospital (St. Andrew's Road) and Lilavati Hospital, as well as S. L. Raheja Hospital (Mahim), P. D. Hinduja Hospital (Mahim), and Apollo Spectra Hospitals.",
   }),
   defineQuestion({
     name: "What conditions does an orthopaedic and sports surgeon treat?",
@@ -41,9 +41,7 @@ useSchemaOrg([
     <ConditionsGrid />
     <TreatmentTechniques />
     <GallerySection />
-    <!-- Deactivated for NMC compliance:
     <TestimonialsSection />
-    -->
     <LatestArticles />
     <PatientEducation />
   </div>

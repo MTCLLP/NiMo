@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-09-22
+draft: false
 description: Scheduled for elbow arthroscopy? Discover what keyhole elbow surgery treats, how the procedure is performed safely, and what your week-by-week recovery looks like.
 image: /blog/elbow-arthroscopy-what-to-expect.webp
 imageAlt: High-definition camera arthroscopy of the elbow joint showing surgical portals and joint interior

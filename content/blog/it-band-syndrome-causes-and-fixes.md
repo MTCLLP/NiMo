@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-10-09
+draft: false
 description: Sharp pain on the outside of your knee? Learn the real biomechanical causes of IT Band Syndrome, debunk foam rolling myths, and discover evidence-based fixes.
 image: /blog/it-band-syndrome-causes-and-fixes.webp
 imageAlt: Lateral knee anatomy showing iliotibial band compression against lateral femoral epicondyle

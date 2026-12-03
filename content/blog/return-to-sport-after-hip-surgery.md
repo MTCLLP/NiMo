@@ -4,13 +4,14 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-10-23
+draft: false
 description: Planning your return to competition after hip arthroscopy or labral repair? Discover the 4-phase criteria-based return-to-sport testing battery and timeline.
 image: /blog/return-to-sport-after-hip-surgery.webp
 imageAlt: Athlete undergoing dynamic single leg hop testing and hip rehabilitation after hip arthroscopy
 readTime: 13 min read
 seo:
-  title: "Return to Sport After Hip Surgery: Criteria & Recovery Phases"
-  description: Comprehensive clinical guide on returning to sports after hip arthroscopy. Learn objective clearance criteria, Limb Symmetry Index benchmarks, and drills.
+  title: "Return to Sport After Hip Arthroscopy: Timeline (Weeks & Months) & Criteria"
+  description: "When can you run, cut, or compete after hip arthroscopy or labral repair? Explore the week-by-week timeline, 4-phase rehab milestones, and objective clearance tests."
 slug: return-to-sport-after-hip-surgery
 tags:
   - return to sport after hip surgery

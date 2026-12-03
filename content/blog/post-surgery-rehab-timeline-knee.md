@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: "2026-11-06"
+draft: false
 description: Comprehensive clinical knee surgery rehabilitation timeline. Compare recovery phases, milestones, exercises, and return-to-activity criteria for ACL, meniscus, and joint replacement.
 image: /blog/post-surgery-rehab-timeline-knee.webp
 imageAlt: Rehabilitation recovery timeline and physical therapy exercise protocol following knee surgery

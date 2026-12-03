@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-08-11
+draft: false
 description: A patient-friendly guide to the most common sports-related knee injuries, what causes them, how they feel, and when to seek care from an orthopaedic specialist.
 image: /blog/sports-knee-injuries.webp
 imageAlt: Diagram of common knee injuries in athletes

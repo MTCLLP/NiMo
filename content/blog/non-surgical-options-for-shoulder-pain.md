@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Shoulder Health
 date: 2026-08-25
+draft: false
 description: Not all shoulder pain needs surgery. Explore the evidence-backed non-surgical options, from physiotherapy and injections to activity modification, and find out when they work best.
 image: /blog/non-surgical-shoulder-pain.webp
 imageAlt: Person doing shoulder physiotherapy exercises with a physiotherapist

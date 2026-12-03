@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: "2026-11-03"
+draft: false
 description: Meniscus repair vs meniscectomy (removal) compared in detail. Learn which procedure protects long-term joint health, recovery timelines, vascular zones, and clinical criteria.
 image: /blog/meniscus-repair-vs-removal.webp
 imageAlt: Comparison of arthroscopic meniscus repair with sutures versus partial meniscectomy removal

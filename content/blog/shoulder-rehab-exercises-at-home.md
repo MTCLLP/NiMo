@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Shoulder Health
 date: 2026-08-28
+draft: false
 description: A practical, safe guide to at-home shoulder rehabilitation exercises, covering range of motion, rotator cuff strengthening, and scapular control.
 image: /blog/shoulder-rehab-exercises.webp
 imageAlt: Person performing a shoulder rehabilitation exercise at home with a resistance band

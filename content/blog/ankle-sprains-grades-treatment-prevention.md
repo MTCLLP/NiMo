@@ -4,13 +4,14 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-09-04
+draft: false
 description: "Learn how ankle ligament sprains are graded, clinical criteria for when an X-ray is required (Ottawa rules), and evidence-based rehabilitation protocols."
 image: /blog/ankle-sprains-grades-treatment-prevention.webp
 imageAlt: Medical diagram illustrating lateral ankle ligament sprain grades and evidence-based rehabilitation protocols
 readTime: 8 min read
 seo:
-  title: "Ankle Sprain Grades (1, 2, 3): Ottawa Rules, When to X-Ray & Recovery"
-  description: "Learn how ankle ligament sprains are graded, clinical criteria for when an X-ray is required (Ottawa rules), and evidence-based rehabilitation protocols."
+  title: "Ankle Sprain Grades 1–3: When to X-Ray (Ottawa Rules) & Recovery"
+  description: "Twisted your ankle? Check Ottawa Ankle Rules to know if you need an X-ray, compare Grade 1, 2 & 3 ligament tears, and follow PEACE & LOVE recovery to prevent repeat sprains."
 slug: ankle-sprains-grades-treatment-prevention
 tags:
   - ankle sprain treatment
@@ -112,7 +113,7 @@ When a ligament is torn, two crucial systems are damaged simultaneously:
 1. **Mechanical Restraints**: The physical collagen fibres that tether bone to bone.
 2. **Neuromuscular Proprioceptors**: Thousands of microscopic mechanoreceptors embedded inside the ligament that continuously signal joint position, balance, and spatial orientation to your brain.
 
-If you don't actively retrain these mechanoreceptors through balance and proprioception drills, your brain's reflexive reaction time remains sluggish. The next time your foot tilts inward, the peroneal muscles fail to fire fast enough to correct the ankle, causing it to "give way" repeatedly—the hallmark of **Chronic Ankle Instability (CAI)**. [2]
+If you don't actively retrain these mechanoreceptors through balance and proprioception drills, your brain's reflexive reaction time remains sluggish. The next time your foot tilts inward, the peroneal muscles fail to fire fast enough to correct the ankle, causing it to "give way" repeatedly—the hallmark of **[Chronic Ankle Instability (CAI)](/blog/chronic-ankle-instability-after-repeated-sprains)**. [2]
 
 Repeated micro-inversion events cause recurrent shearing between the talus and tibia, which can eventually lead to early-onset post-traumatic osteoarthritis. [6]
 

@@ -2,12 +2,12 @@
 import { computed } from "vue";
 
 useHead({
-  title: "About Dr. Nihar Modi | Orthopaedic & Sports Surgeon in Mumbai",
+  title: "About Dr. Nihar Modi (Dr. Modi) | Orthopedic & Sports Surgeon in Bandra & Mumbai",
   meta: [
     {
       name: "description",
       content:
-        "Learn about Dr. Nihar Modi, a highly qualified orthopaedic surgeon in Mumbai specializing in joint replacement, sports medicine, and arthroscopic surgeries.",
+        "Learn about Dr. Nihar Modi (Dr. Modi), Orthopedic & Sports Surgeon in Bandra & Mumbai with international fellowships from Sydney (AOA) & USA, specializing in arthroscopy, sports injuries & joint replacement.",
     },
   ],
 });

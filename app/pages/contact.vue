@@ -2,16 +2,16 @@
 import { useHead } from '#imports'
 
 useHead({
-  title: 'Contact Dr. Nihar Modi | Orthopaedic Surgeon Santacruz West, Bandra & Mumbai',
+  title: 'Book a Consultation | Orthopedic & Sports Surgeon, Bandra & Santacruz | Dr. Nihar Modi',
   meta: [
     {
       name: 'description',
       content:
-        'Consult Dr. Nihar Modi, specialist orthopaedic and sports surgeon in Santacruz West, Bandra West, Mahim, and Tardeo, Mumbai. Call +91 98330 66702 for knee, shoulder, and joint appointments.',
+        'Book an appointment with Dr. Nihar Modi (Dr. Modi), Orthopedic & Sports Surgeon in Bandra West, Santacruz West, Mahim & Tardeo, Mumbai. Call/WhatsApp +91 98330 66702 for knee, shoulder & joint MRI reviews.',
     },
     {
       property: 'og:title',
-      content: 'Contact Dr. Nihar Modi | Orthopaedic Surgeon Mumbai',
+      content: 'Book a Consultation | Dr. Nihar Modi - Orthopedic Surgeon Mumbai',
     },
     {
       property: 'og:description',

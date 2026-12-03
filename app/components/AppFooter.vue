@@ -68,6 +68,11 @@
           >About</NuxtLink
         >
         <NuxtLink
+          to="/orthopedic-surgeon-bandra"
+          class="text-[15px] text-white hover:text-white/80 transition-colors"
+          >Orthopedic Surgeon Bandra</NuxtLink
+        >
+        <NuxtLink
           to="/conditions"
           class="text-[15px] text-white hover:text-white/80 transition-colors"
           >Conditions</NuxtLink
@@ -87,13 +92,11 @@
           class="text-[15px] text-white hover:text-white/80 transition-colors"
           >FAQs</NuxtLink
         >
-        <!-- Deactivated for NMC compliance:
         <NuxtLink
           to="/testimonials"
           class="text-[15px] text-white hover:text-white/80 transition-colors"
           >Testimonials</NuxtLink
         >
-        -->
         <NuxtLink
           to="/gallery"
           class="text-[15px] text-white hover:text-white/80 transition-colors"

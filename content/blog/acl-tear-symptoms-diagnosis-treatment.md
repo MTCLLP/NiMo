@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-08-04
+draft: false
 description: "Felt a pop in your knee followed by swelling? Understand ACL tear grades, clinical Lachman & pivot shift evaluations, and conservative rehab vs surgical reconstruction."
 image: /blog/acl-tear.webp
 imageAlt: Illustration of an ACL tear in the knee joint

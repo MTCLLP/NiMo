@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Orthopaedics
 date: "2026-11-10"
+draft: false
 description: We debunk 8 widespread myths about orthopaedic surgery using peer-reviewed scientific evidence. Learn the truth about joint replacements, arthroscopy, pain, and recovery.
 image: /blog/myths-about-orthopaedic-surgery.webp
 imageAlt: Common myths and facts about modern orthopaedic surgery and joint replacement

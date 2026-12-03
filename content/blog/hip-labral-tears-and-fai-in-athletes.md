@@ -4,13 +4,14 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-09-01
+draft: false
 description: "Deep groin pain or hip clicking during sport? Understand the difference between FAI and labral tears, non-surgical management, and when arthroscopic repair is indicated."
 image: /blog/hip-labral-tears-fai.webp
 imageAlt: Medical illustration showing hip joint anatomy, acetabular labral tear, and femoroacetabular impingement (FAI)
 readTime: 9 min read
 seo:
-  title: "Hip Labral Tear vs FAI in Athletes: Symptoms, Tests & Treatment Options"
-  description: "Deep groin pain or hip clicking during sport? Understand the difference between FAI and labral tears, non-surgical management, and when arthroscopic repair is indicated."
+  title: "Hip Labral Tear vs FAI: CAM, Pincer, Symptoms & Diagnosis"
+  description: "Deep groin pain or hip clicking during sport? Compare CAM vs pincer FAI and acetabular labral tears, FADIR clinical tests, MRI findings, and diagnostic pathways."
 slug: hip-labral-tears-and-fai-in-athletes
 tags:
   - hip labral tear

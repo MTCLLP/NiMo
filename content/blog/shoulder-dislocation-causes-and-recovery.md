@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-08-21
+draft: false
 description: A shoulder dislocation is a painful and often frightening injury. This guide explains what causes it, what happens to your shoulder, and how recovery works.
 image: /blog/shoulder-dislocation.webp
 imageAlt: Illustration of a shoulder dislocation showing the ball displaced from the socket

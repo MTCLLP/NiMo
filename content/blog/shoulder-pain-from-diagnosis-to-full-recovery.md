@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Shoulder Surgery
 date: 2026-10-27
+draft: false
 description: Struggling with shoulder pain when lifting your arm, working out, or sleeping? Discover the differential diagnosis, clinical tests, and complete recovery pathways.
 image: /blog/shoulder-pain-from-diagnosis-to-full-recovery.webp
 imageAlt: Orthopaedic specialist examining patient shoulder joint range of motion and rotator cuff stability

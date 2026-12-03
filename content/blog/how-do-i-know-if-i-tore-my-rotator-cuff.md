@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-09-29
+draft: false
 description: Wondering if your shoulder pain is a torn rotator cuff? Learn the classic signs, night pain patterns, at-home self-checks, and how orthopaedic specialists confirm the diagnosis.
 image: /blog/how-do-i-know-if-i-tore-my-rotator-cuff.webp
 imageAlt: Orthopaedic examination of the shoulder joint evaluating rotator cuff tendon tear symptoms

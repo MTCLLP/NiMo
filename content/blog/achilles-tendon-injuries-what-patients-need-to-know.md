@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-09-08
+draft: false
 description: "Experiencing sudden heel pain or morning stiffness? Learn how to distinguish an Achilles rupture from tendinopathy, the Thompson test, and evidence-based recovery protocols."
 image: /blog/achilles-tendon-injuries.webp
 imageAlt: "Medical diagram illustrating Achilles tendon anatomy, midportion tendinopathy, and surgical tendon repair"

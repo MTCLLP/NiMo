@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: "2026-10-30"
+draft: false
 description: A complete step-by-step clinical guide to ACL reconstruction surgery. Explore graft options, arthroscopic surgical steps, fixation techniques, and what to expect during recovery.
 image: /blog/acl-reconstruction-surgery-step-by-step.webp
 imageAlt: Step-by-step arthroscopic anterior cruciate ligament (ACL) reconstruction surgery diagram and surgical workflow

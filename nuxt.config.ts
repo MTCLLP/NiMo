@@ -12,12 +12,14 @@ const getAllSitemapUrls = () => {
   // Core static pages
   const corePages = [
     { loc: '/', priority: 1.0, changefreq: 'weekly' as const },
+    { loc: '/orthopedic-surgeon-bandra', priority: 0.95, changefreq: 'weekly' as const },
     { loc: '/about', priority: 0.9, changefreq: 'monthly' as const },
     { loc: '/procedures', priority: 0.9, changefreq: 'weekly' as const },
     { loc: '/conditions', priority: 0.9, changefreq: 'weekly' as const },
     { loc: '/blog', priority: 0.8, changefreq: 'daily' as const },
     { loc: '/contact', priority: 0.8, changefreq: 'monthly' as const },
     { loc: '/faqs', priority: 0.7, changefreq: 'monthly' as const },
+    { loc: '/testimonials', priority: 0.7, changefreq: 'monthly' as const },
     { loc: '/gallery', priority: 0.6, changefreq: 'monthly' as const },
     { loc: '/educational-videos', priority: 0.7, changefreq: 'weekly' as const },
     { loc: '/privacy-policy', priority: 0.3, changefreq: 'yearly' as const },
@@ -75,6 +77,7 @@ const getAllSitemapUrls = () => {
     files.forEach((filename) => {
       const slug = filename.replace('.md', '')
       const content = readFileSync(join(blogDir, filename), 'utf-8')
+      if (/^draft:\s*true\b/m.test(content)) return
       const dateMatch = content.match(/^date:\s*["']?([^"'\n\r]+)["']?/m)
       const lastmod = dateMatch ? dateMatch[1].trim() : undefined
 
@@ -116,7 +119,6 @@ export default defineNuxtConfig({
   },
   sitemap: {
     xsl: false,
-    exclude: ['/testimonials'],
     // Inject all verified site URLs at build time.
     // This approach works for static generation (npm run generate) because
     // it runs when nuxt.config is loaded — no runtime server required.

@@ -6,12 +6,17 @@ useSchemaOrg([
     "@type": "Physician" as any,
     "@id": "https://drniharmodi.com/#physician",
     name: "Dr. Nihar Modi",
+    jobTitle: "Orthopedic and Sports Surgeon",
     description:
-      "Dr. Nihar Modi is a specialist orthopaedic and sports surgeon in Mumbai, specializing in arthroscopic surgery, ACL reconstruction, joint replacement, and sports medicine.",
+      "Dr. Nihar Modi is a specialist orthopedic (orthopaedic) and sports surgeon in Bandra and Mumbai, specializing in arthroscopic surgery, ACL reconstruction, shoulder surgery, joint preservation, and joint replacement.",
     url: "https://drniharmodi.com/",
     telephone: "+91 98330 66702",
     image: "https://drniharmodi.com/about-dr-nihar-modi.webp",
     medicalSpecialty: [
+      {
+        "@type": "MedicalSpecialty",
+        name: "Orthopedic Surgery",
+      },
       {
         "@type": "MedicalSpecialty",
         name: "Orthopaedic Surgery",
@@ -31,12 +36,72 @@ useSchemaOrg([
     ],
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Santacruz West / Bandra West / Khar",
+      streetAddress: "Bandra West / Santacruz West / Khar",
       addressLocality: "Mumbai",
       addressRegion: "Maharashtra",
-      postalCode: "400054",
+      postalCode: "400050",
       addressCountry: "IN",
     },
+    areaServed: [
+      {
+        "@type": "Place",
+        name: "Bandra, Mumbai",
+        sameAs: "https://www.wikidata.org/wiki/Q790339",
+      },
+      {
+        "@type": "Place",
+        name: "Bandra West, Mumbai",
+      },
+      {
+        "@type": "Place",
+        name: "Bandra East (BKC), Mumbai",
+      },
+      {
+        "@type": "Place",
+        name: "Khar West, Mumbai",
+      },
+      {
+        "@type": "Place",
+        name: "Santacruz West, Mumbai",
+      },
+      {
+        "@type": "City",
+        name: "Mumbai",
+        sameAs: "https://www.wikidata.org/wiki/Q1156",
+      },
+    ],
+    hospitalAffiliation: [
+      {
+        "@type": "Hospital",
+        name: "Holy Family Hospital & Medical Research Center, Bandra West",
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "St. Andrew's Road, Bandra West",
+          addressLocality: "Mumbai",
+          postalCode: "400050",
+          addressCountry: "IN",
+        },
+      },
+      {
+        "@type": "Hospital",
+        name: "Lilavati Hospital & Research Centre, Bandra West",
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "A-791, Bandra Reclamation, Bandra West",
+          addressLocality: "Mumbai",
+          postalCode: "400050",
+          addressCountry: "IN",
+        },
+      },
+      {
+        "@type": "Hospital",
+        name: "S. L. Raheja Hospital, Mahim",
+      },
+      {
+        "@type": "Hospital",
+        name: "Apollo Spectra Hospitals, Mumbai",
+      },
+    ],
     sameAs: [
       "https://www.linkedin.com/in/dr-nihar-modi-8702672a4/",
       "https://www.instagram.com/dr_sportho/",

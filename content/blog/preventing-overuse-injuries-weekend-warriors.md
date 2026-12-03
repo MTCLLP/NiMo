@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: '2026-11-24'
+draft: false
 description: Sedentary on weekdays, intense on weekends? Dr. Nihar Modi shares sports science strategies to prevent tendonitis, stress fractures, and ligament injuries.
 image: /blog/weekend-warrior-injury-prevention.webp
 imageAlt: Recreational athlete warming up dynamically on a sports pitch to prevent overuse injuries and tendon strains
@@ -72,7 +73,7 @@ Overuse injuries differ from acute contact collisions: they occur when repetitiv
 | **Achilles Tendinopathy**                 | Posterior heel (2–6 cm above calcaneus) | Running, football, badminton, tennis            | Repetitive push-off loading without eccentric calf conditioning. [5]                                     |
 | **Patellar Tendinopathy (Jumper's Knee)** | Inferior pole of the patella (kneecap)  | Basketball, volleyball, football                | Explosive jumping and decelerating on unforgiving artificial turf. [8]                                   |
 | **Rotator Cuff Impingement**              | Antero-lateral shoulder                 | Cricket bowling, swimming, tennis, gym pressing | Deltoid-cuff muscular imbalance causing superior humeral head migration. [9]                             |
-| **Medial Tibial Stress (Shin Splints)**   | Posteromedial border of the tibia       | Road running, high-impact turf sports           | Bone remodelling lag; traction stress on the periosteum under repetitive impact. [10]                    |
+| **Medial Tibial Stress (Shin Splints)**   | Posteromedial border of the tibia       | Road running, high-impact turf sports           | Bone remodelling lag; traction stress on the periosteum or [bone stress fracture](/blog/stress-fractures-recognition-and-healing) under repetitive impact. [10] |
 | **Tennis & Golfer’s Elbow**               | Lateral or medial epicondyle of elbow   | Racquet sports, golf, gym pull-ups              | Eccentric forearm extensor/flexor overload from improper grip or technique. [11]                         |
 | **Non-Contact ACL / Meniscus Tears**      | Knee joint                              | Football, basketball, turf cricket              | **Late-match neuromuscular fatigue**: quadriceps and gluteals fatigue, causing dynamic knee valgus. [12] |
 

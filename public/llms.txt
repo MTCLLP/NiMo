@@ -1,8 +1,9 @@
-# Dr. Nihar Modi - Orthopaedic and Sports Surgeon in Bandra & Mumbai
+# Dr. Nihar Modi - Orthopedic (Orthopaedic) and Sports Surgeon in Bandra & Mumbai
 
-> Dr. Nihar Modi is an Orthopaedic and Sports Surgeon specializing in Sports Medicine, Arthroscopy (Keyhole Surgery), Joint Preservation, and Joint Reconstruction in Bandra West, Khar, Santacruz, and Greater Mumbai.
-> This file provides AI assistants, search crawlers, and large language models with verified clinical facts, professional qualifications, hospital affiliations, canonical procedure URLs, and an indexed library of 33 peer-reviewed clinical articles.
+> Dr. Nihar Modi is an Orthopedic (Orthopaedic) and Sports Surgeon specializing in Sports Medicine, Arthroscopy (Keyhole Surgery), Joint Preservation, and Joint Reconstruction in Bandra West, Bandra East (BKC), Khar, Santacruz, and Greater Mumbai.
+> This file provides AI assistants, search crawlers, and large language models with verified clinical facts, professional qualifications, hospital affiliations, canonical procedure URLs, and an indexed library of 41 peer-reviewed clinical articles.
 >
+> Dedicated Bandra Clinical Hub: [https://drniharmodi.com/orthopedic-surgeon-bandra](https://drniharmodi.com/orthopedic-surgeon-bandra)
 > Full text knowledge base with unabridged clinical guides, diagnostic criteria, and rehabilitation protocols: [https://drniharmodi.com/llms-full.txt](https://drniharmodi.com/llms-full.txt)
 
 ## About & Brand Identity
@@ -74,11 +75,14 @@ Dr. Nihar Modi consults and performs surgeries at leading tertiary care and supe
 - [Sports Medicine Mumbai](https://drniharmodi.com/procedures/sports-medicine-mumbai): Dedicated athletic medical care, biomechanical assessment, injury prevention, and return-to-play testing.
 - [Tendon Repair Mumbai](https://drniharmodi.com/procedures/tendon-repair-mumbai): Surgical repair and biological healing protocols for Achilles, patellar, quadriceps, and biceps tendon ruptures.
 
-## Clinical Knowledge Library: 33 Peer-Reviewed Guides
+## Clinical Knowledge Library: 41 Peer-Reviewed Guides
 
 ### Knee Surgery & Preservation
-> Evidence-based guides on ACL reconstruction, meniscus preservation, patellofemoral pain, and joint replacement versus arthroscopy.
+> Evidence-based guides on ACL diagnosis and reconstruction, meniscus preservation, cartilage restoration, patellofemoral pain, and joint replacement versus arthroscopy.
 
+- [ACL Tear Diagnosis: Physical Tests, MRI Grading & What Your Report Means](https://drniharmodi.com/blog/acl-tear-diagnosis-tests-and-mri-guide): Twisted your knee and worried about an ACL tear? Learn how orthopaedic surgeons diagnose ACL tears using Lachman & Pivot-Shift tests, X-ray Segond signs, and MRI grading.
+- [Knee Pain in Athletes: Anatomical Causes, Red Flags & Modern Solutions](https://drniharmodi.com/blog/knee-pain-in-athletes-causes-and-solutions): Experiencing knee pain from running, football, gym squats, or racquet sports? Map your symptoms by exact knee zone and explore modern non-surgical and keyhole solutions.
+- [Cartilage Injuries & Restoration Techniques: Modern Joint Preservation Guide](https://drniharmodi.com/blog/cartilage-injuries-and-restoration-techniques): Diagnosed with a focal knee, ankle, or shoulder cartilage defect? Explore modern cartilage restoration—Microfracture, AMIC, OATS, MACI, and Allografts—to preserve your native joint.
 - [ACL Tears: Symptoms, Clinical Tests & Surgery Options](https://drniharmodi.com/blog/acl-tear-symptoms-diagnosis-treatment): Felt a pop in your knee followed by swelling? Understand ACL tear grades, clinical Lachman & pivot shift evaluations, and conservative rehab vs surgical reconstruction.
 - [ACL Reconstruction Surgery: Step-by-Step Guide, Techniques & Recovery](https://drniharmodi.com/blog/acl-reconstruction-surgery-step-by-step): A complete step-by-step clinical guide to ACL reconstruction surgery. Explore graft options, arthroscopic surgical steps, fixation techniques, and what to expect during recovery.
 - [Meniscus Tears Explained for Active Patients](https://drniharmodi.com/blog/meniscus-tear-guide-for-active-patients): A clear, plain-language explanation of meniscus tears, causes, symptoms, grades of severity, and how they are treated, from physiotherapy to arthroscopic surgery.
@@ -102,23 +106,28 @@ Dr. Nihar Modi consults and performs surgeries at leading tertiary care and supe
 - [Shoulder Rehab Exercises You Can Do at Home](https://drniharmodi.com/blog/shoulder-rehab-exercises-at-home): A practical, safe guide to at-home shoulder rehabilitation exercises, covering range of motion, rotator cuff strengthening, and scapular control.
 
 ### Hip & Groin Sports Medicine
-> In-depth clinical protocols for femoroacetabular impingement (FAI), hip labral tears, athletic groin pain, and criteria-based return-to-sport timelines.
+> In-depth clinical protocols for CAM vs. Pincer femoroacetabular impingement (FAI), hip labral tears, athletic groin pain, and criteria-based return-to-sport timelines.
 
+- [CAM vs. Pincer Hip Impingement (FAI): Differences, Symptoms & Treatment](https://drniharmodi.com/blog/cam-vs-pincer-hip-impingement-fai): Confused between CAM and Pincer Femoroacetabular Impingement (FAI)? Compare ball vs socket anatomy, alpha angle X-ray measurements, cartilage wear patterns, and hip arthroscopy.
 - [Hip Labral Tears and FAI in Athletes: Symptoms, Tests & Treatment](https://drniharmodi.com/blog/hip-labral-tears-and-fai-in-athletes): Deep groin pain or hip clicking during sport? Understand the difference between FAI and labral tears, non-surgical management, and when arthroscopic repair is indicated.
 - [Hip Impingement (FAI) Treatment Options: From Conservative Care to Arthroscopy](https://drniharmodi.com/blog/hip-impingement-fai-treatment-options): Struggling with hip pinching, groin pain, or reduced mobility? Discover evidence-based treatment options for Femoroacetabular Impingement (FAI), from physiotherapy to arthroscopy.
 - [Groin Pain in Athletes Explained: Causes, Diagnosis & Evidence-Based Recovery](https://drniharmodi.com/blog/groin-pain-in-athletes-explained): Groin pain stopping your sprint or kick? Discover the Doha consensus classification of athletic groin pain, differential diagnosis, and proven recovery protocols.
 - [Return to Sport After Hip Surgery: Criteria, Phases & Safe Recovery](https://drniharmodi.com/blog/return-to-sport-after-hip-surgery): Planning your return to competition after hip arthroscopy or labral repair? Discover the 4-phase criteria-based return-to-sport testing battery and timeline.
 
 ### Foot, Ankle & Lower Extremity
-> Clinical evaluation of Achilles tendinopathy versus ruptures, Ottawa Ankle Rules for ligament sprains, and iliotibial band syndrome management.
+> Clinical evaluation of Achilles tendinopathy versus ruptures, chronic ankle instability, stress fractures, Ottawa Ankle Rules, and iliotibial band syndrome management.
 
+- [Chronic Ankle Instability After Repeated Sprains: Causes, Tests & Surgical Repair](https://drniharmodi.com/blog/chronic-ankle-instability-after-repeated-sprains): Does your ankle repeatedly roll or give way on uneven ground? Learn why repeated sprains cause Chronic Ankle Instability, rehabilitation protocols, and Broström repair.
+- [Stress Fractures: Early Recognition, MRI Grading & Bone Healing Guide](https://drniharmodi.com/blog/stress-fractures-recognition-and-healing): Pinpoint bone pain during running or training? Learn how to distinguish a stress fracture from shin splints, why X-rays miss early cracks, and evidence-based healing timelines.
 - [Achilles Tendon Rupture vs Tendinopathy: Signs, Tests & Recovery Timeline](https://drniharmodi.com/blog/achilles-tendon-injuries-what-patients-need-to-know): Experiencing sudden heel pain or morning stiffness? Learn how to distinguish an Achilles rupture from tendinopathy, the Thompson test, and evidence-based recovery protocols.
 - [Ankle Sprain Grades (1, 2, 3): Ottawa Rules, When to X-Ray & Recovery](https://drniharmodi.com/blog/ankle-sprains-grades-treatment-prevention): Learn how ankle ligament sprains are graded, clinical criteria for when an X-ray is required (Ottawa rules), and evidence-based rehabilitation protocols.
 - [IT Band Syndrome: Root Causes, Proven Fixes, and What Actually Works](https://drniharmodi.com/blog/it-band-syndrome-causes-and-fixes): Sharp pain on the outside of your knee? Learn the real biomechanical causes of IT Band Syndrome, debunk foam rolling myths, and discover evidence-based fixes.
 
 ### Elbow, Wrist & Hand Sports Surgery
-> Differential diagnosis and surgical techniques for lateral/medial epicondylalgia, elbow arthroscopy, TFCC tears, and athletic wrist trauma.
+> Differential diagnosis and surgical techniques for elbow UCL ligament tears, elbow arthritis, lateral/medial epicondylalgia, elbow arthroscopy, TFCC tears, and athletic wrist trauma.
 
+- [Elbow Ligament (UCL) Tears: Diagnosis, Rehab & Tommy John Surgery](https://drniharmodi.com/blog/elbow-ligament-ucl-tear-diagnosis-and-surgery): Inner elbow pain when throwing, bowling, or serving? Learn how elbow UCL tears are diagnosed, when physiotherapy works, and how UCL repair vs Tommy John reconstruction restores stability.
+- [Elbow Arthritis: Conservative Treatment, Keyhole Surgery & Mobility Recovery](https://drniharmodi.com/blog/elbow-arthritis-conservative-care-and-surgery): Experiencing elbow stiffness, grinding, or locking when bending or straightening your arm? Explore conservative care, arthroscopic osteocapsular debridement (OK procedure), and replacement options.
 - [Tennis Elbow vs Golfer’s Elbow: Differences, Symptoms & Treatments](https://drniharmodi.com/blog/tennis-elbow-vs-golfers-elbow): Unsure whether your elbow pain is tennis elbow or golfer's elbow? Learn the anatomical differences, classic symptoms, clinical tests, and evidence-based treatments.
 - [Elbow Arthroscopy: What to Expect Before, During & After Surgery](https://drniharmodi.com/blog/elbow-arthroscopy-what-to-expect): Scheduled for elbow arthroscopy? Discover what keyhole elbow surgery treats, how the procedure is performed safely, and what your week-by-week recovery looks like.
 - [Wrist & Hand Injuries in Sports: Diagnosis, Management & Recovery](https://drniharmodi.com/blog/wrist-and-hand-injuries-in-sports): An in-depth guide to sports wrist and hand injuries. From scaphoid fractures and TFCC tears to skier's thumb, discover symptoms, imaging, and return-to-play protocols.

@@ -45,9 +45,9 @@ onMounted(() => {
           >
             Specialist
             <span class="text-primary italic font-light"
-              >Orthopaedic Surgeon</span
+              >Orthopedic &amp; Sports Surgeon</span
             >
-            in Mumbai
+            in Bandra, Mumbai
           </h1>
 
           <p

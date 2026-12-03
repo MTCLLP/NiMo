@@ -4,13 +4,14 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-10-20
+draft: false
 description: Groin pain stopping your sprint or kick? Discover the Doha consensus classification of athletic groin pain, differential diagnosis, and proven recovery protocols.
 image: /blog/groin-pain-in-athletes-explained.webp
 imageAlt: Football player clutching inner groin and hip demonstrating athletic groin pain and adductor strain
 readTime: 13 min read
 seo:
-  title: "Groin Pain in Athletes Explained: Causes, Diagnosis & Treatment"
-  description: Complete orthopaedic guide to athletic groin pain based on the Doha agreement. Understand adductor strains, sports hernias, osteitis pubis, and hip-related pain.
+  title: "Athletic Groin Pain: Adductor Strain vs Sports Hernia & FAI (Doha Guide)"
+  description: "Sharp groin pain when sprinting or kicking? Use the Doha consensus to separate adductor tears, osteitis pubis, sports hernia, and hip FAI—plus active rehab steps."
 slug: groin-pain-in-athletes-explained
 tags:
   - groin pain in athletes

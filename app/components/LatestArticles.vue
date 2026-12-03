@@ -1,6 +1,6 @@
 <script setup lang="ts">
 const { data: posts } = await useAsyncData('home-latest-posts', () =>
-  queryCollection('blog').order('date', 'DESC').limit(4).all()
+  queryCollection('blog').where('draft', '=', false).order('date', 'DESC').limit(4).all()
 )
 
 const getPostSlug = (post: any) => post.path?.split('/').pop() ?? post.slug

@@ -17,6 +17,7 @@ export default defineContentConfig({
         tags: z.array(z.string()),
         image: z.string().optional(),
         imageAlt: z.string().optional(),
+        draft: z.boolean().default(false),
       })
     })
   }

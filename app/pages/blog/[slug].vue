@@ -19,7 +19,7 @@ if (!post.value) {
 
 // Fetch all posts to derive related articles
 const { data: allPosts } = await useAsyncData('all-blog-posts', () =>
-  queryCollection('blog').order('date', 'DESC').all()
+  queryCollection('blog').where('draft', '=', false).order('date', 'DESC').all()
 )
 
 // Compute up to 3 related articles based on category and tags matching
@@ -212,8 +212,26 @@ useHead({
           variant="banner"
         />
 
+        <!-- Author & Local Clinic Callout -->
+        <div class="mt-10 p-6 sm:p-7 bg-slate-50 border border-slate-200 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-secondary mb-1">
+              Specialist Consultation • Bandra &amp; Mumbai
+            </p>
+            <h3 class="text-lg font-bold text-primary mb-1">
+              Experiencing Joint Pain or a Sports Injury?
+            </h3>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              Consult <NuxtLink to="/orthopedic-surgeon-bandra" class="text-secondary font-semibold hover:underline">Dr. Nihar Modi, Orthopedic &amp; Sports Surgeon in Bandra, Mumbai</NuxtLink> for an evidence-based clinical evaluation and MRI review.
+            </p>
+          </div>
+          <UiButton to="/contact" variant="primary" size="md" class="shrink-0">
+            Book Appointment
+          </UiButton>
+        </div>
+
         <!-- Disclaimer -->
-        <div class="mt-8 mb-16 bg-amber-50 border border-amber-200 rounded-xl p-5">
+        <div class="mt-6 mb-16 bg-amber-50 border border-amber-200 rounded-xl p-5">
           <p class="text-xs text-amber-700 leading-relaxed">
             <strong>Medical Disclaimer:</strong> This article is written for general informational purposes only and does not constitute medical advice.
             It is not a substitute for professional medical diagnosis, treatment, or consultation. Always seek the guidance of a qualified healthcare

@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-10-06
+draft: false
 description: Struggling with front knee pain when running, climbing stairs, or sitting? Discover evidence-based causes, diagnostic tests, and proven rehabilitation protocols for Runner's Knee.
 image: /blog/patellofemoral-pain-syndrome-runners-knee.webp
 imageAlt: Athlete holding knee illustrating anterior patellofemoral knee pain and runner's knee anatomy

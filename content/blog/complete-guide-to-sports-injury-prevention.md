@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-09-11
+draft: false
 description: An evidence-backed roadmap to injury-proofing your body. Learn neuromuscular warm-ups, load management, recovery science, and kinetic chain biomechanics.
 image: /blog/sports-injury-prevention-guide.webp
 imageAlt: Athletes performing dynamic neuromuscular warm-up and injury prevention drills on a sports field

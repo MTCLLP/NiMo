@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-09-15
+draft: false
 description: Unsure whether your elbow pain is tennis elbow or golfer's elbow? Learn the anatomical differences, classic symptoms, clinical tests, and evidence-based treatments.
 image: /blog/tennis-elbow-vs-golfers-elbow.webp
 imageAlt: Anatomical comparison between lateral epicondylitis (tennis elbow) and medial epicondylitis (golfer's elbow)

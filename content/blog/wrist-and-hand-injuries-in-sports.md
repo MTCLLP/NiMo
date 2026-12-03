@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-09-18
+draft: false
 description: An in-depth guide to sports wrist and hand injuries. From scaphoid fractures and TFCC tears to skier's thumb, discover symptoms, imaging, and return-to-play protocols.
 image: /blog/wrist-and-hand-injuries-in-sports.webp
 imageAlt: Medical diagram illustrating carpal bones, TFCC, and common athletic wrist and hand injury locations

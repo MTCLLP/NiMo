@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: '2026-11-20'
+draft: false
 description: Struggling with shoulder pain and stiffness? Learn the critical differences between adhesive capsulitis (frozen shoulder) and rotator cuff tears, tests, and recovery.
 image: /blog/frozen-shoulder-vs-rotator-cuff.webp
 imageAlt: Comparative medical illustration showing contracted joint capsule in frozen shoulder versus a torn tendon in a rotator cuff injury

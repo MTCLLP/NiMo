@@ -4,6 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: '2026-11-17'
+draft: false
 description: Expert guide to arthroscopic shoulder labrum surgery by Dr. Nihar Modi. Understand Bankart lesions, SLAP tears, suture anchors, recovery stages, and return to sport.
 image: /blog/shoulder-labrum-repair.webp
 imageAlt: Anatomical medical illustration of the glenoid labrum showing Bankart lesion, SLAP tear, and arthroscopic suture anchor repair

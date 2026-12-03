@@ -4,13 +4,14 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: 2026-10-16
+draft: false
 description: Struggling with hip pinching, groin pain, or reduced mobility? Discover evidence-based treatment options for Femoroacetabular Impingement (FAI), from physiotherapy to arthroscopy.
 image: /blog/hip-impingement-fai-treatment-options.webp
 imageAlt: Orthopaedic surgeon examining pelvic MRI showing cam and pincer femoroacetabular impingement and hip preservation options
 readTime: 12 min read
 seo:
-  title: "Hip Impingement (FAI) Treatment Options: Non-Surgical to Arthroscopy"
-  description: Complete medical guide on FAI hip impingement treatments. Compare physiotherapy protocols, targeted injections, and minimally invasive hip arthroscopy outcomes.
+  title: "FAI Hip Surgery & Impingement Treatment: Physio, Injections & Arthroscopy"
+  description: "Comparing non-surgical physiotherapy, targeted injections, and hip arthroscopy (cam/pincer reshaping & labral repair) for Femoroacetabular Impingement (FAI) in athletes."
 slug: hip-impingement-fai-treatment-options
 tags:
   - hip impingement treatment
