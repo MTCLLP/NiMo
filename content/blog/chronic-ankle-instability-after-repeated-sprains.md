@@ -75,7 +75,7 @@ In a healthy athlete, if your shoe hits an uneven turf seam and tilts 10 degrees
 
 ## Hidden Collateral Damage Inside a Chronically Unstable Ankle
 
-Every time an unstable ankle rolls or shifts abnormally, surrounding structures absorb destructive shear forces. When evaluating patients with repeated sprains, an orthopedic sports specialist actively screens for four common "co-conspirators": [7, 8]
+Every time an unstable ankle rolls or shifts abnormally, surrounding structures absorb destructive shear forces. When evaluating patients with repeated sprains, an orthopedic sports specialist actively screens for four common "co-conspirators": [7, 8] You can also read our related guide on [acl tear](https://drniharmodi.com/blog/acl-tear-symptoms-diagnosis-treatment) for additional context.
 
 | Associated Condition | Anatomical Site | Classic Patient Symptom |
 | :--- | :--- | :--- |
@@ -137,7 +137,7 @@ Rather than harvesting healthy tendons from elsewhere in the foot (older "non-an
 For high-demand pivoting athletes (footballers, basketball players, kabaddi athletes), patients with generalized ligamentous hyperlaxity, or heavier individuals, a biocompatible high-strength collagen-coated **suture-tape ("Internal Brace")** can be anchored parallel to the repaired native ligament. [16, 17] Acting like an internal seatbelt during early biological healing, suture-tape augmentation protects the repair against accidental stretching and safely supports accelerated functional rehabilitation without altering natural joint kinematics. [16, 17]
 
 ### 4. Tendon Allograft/Autograft Reconstruction (Complex or Revision Cases)
-In rare long-standing cases where native ligament tissue is completely absent, in severe generalized hypermobility (e.g., Ehlers-Danlos spectrum), or after a failed prior surgery, anatomic reconstruction using a free hamstring tendon graft restores physiological ATFL and CFL mechanics. [10, 18]
+In rare long-standing cases where native ligament tissue is completely absent, in severe generalized hypermobility (e.g., Ehlers-Danlos spectrum), or after a failed prior surgery, anatomic reconstruction using a free hamstring tendon graft restores physiological ATFL and CFL mechanics. [10, 18] You can also read our related guide on [achilles tendon](https://drniharmodi.com/blog/achilles-tendon-injuries-what-patients-need-to-know) for additional context.
 
 ---
 

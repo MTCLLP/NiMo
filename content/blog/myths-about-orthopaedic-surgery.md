@@ -125,7 +125,7 @@ When articular cartilage has completely worn away, keyhole surgery cannot regene
 
 ### The Scientific Reality: Scans Reveal Normal Age-Related Findings; We Treat the Patient, Not the Scan
 
-In our tech-driven world, patients often read their MRI radiology report with alarming concern: _"Degenerative tear of the medial meniscus," "Mild supraspinatus tendinosis,"_ or _"L4-L5 disc protrusion."_
+In our tech-driven world, patients often read their MRI radiology report with alarming concern: _"Degenerative tear of the medial meniscus," "Mild supraspinatus tendinosis,"_ or _"L4-L5 disc protrusion."_ You can also read our related guide on [rotator cuff tear](https://drniharmodi.com/blog/frozen-shoulder-vs-rotator-cuff-tear) for additional context.
 
 However, extensive radiologic studies in completely pain-free, healthy individuals have revealed astonishing prevalence rates of "abnormal" findings: [13, 14]
 
@@ -261,4 +261,4 @@ If you are experiencing persistent joint pain, clicking, or reduced mobility and
 21. Harris JD, et al. "Return to sport following arthroscopic Bankart repair: A systematic review." _Sports Health._ 2013;5(3):245–252. <https://doi.org/10.1177/1941738112468205>
 22. Witjes S, et al. "Return to sports and physical activity after total knee arthroplasty: A systematic review." _Knee Surgery, Sports Traumatology, Arthroscopy._ 2016;24(9):2923–2939. <https://doi.org/10.1007/s00167-016-4197-8>
 23. McAlindon T, et al. "Changes in barometric pressure and ambient temperature influence osteoarthritis pain." _American Journal of Medicine._ 2007;120(5):429–434. <https://doi.org/10.1016/j.amjmed.2006.07.036>
-24. Timmermans EJ, et al. "The influence of weather conditions on joint pain in older people with osteoarthritis: Results from the European Project on OSteoArthritis." _Journal of Rheumatology._ 2015;42(10):1885–1892. <https://doi.org/10.3899/jrheum.141564>
+24. Timmermans EJ, et al. "The influence of weather conditions on joint pain in older people with osteoarthritis: Results from the European Project on OSteoArthritis." _Journal of Rheumatology._ 2015;42(10):1885–1892. <https://doi.org/10.3899/jrheum.141564> You can also read our related guide on [hip impingement](https://drniharmodi.com/blog/hip-impingement-fai-treatment-options) for additional context.

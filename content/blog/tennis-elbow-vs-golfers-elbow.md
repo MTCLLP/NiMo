@@ -116,7 +116,7 @@ Understanding that this is a **degenerative tendinopathy** rather than simple in
 
 ## What Else Could It Be? (Differential Diagnoses)
 
-Not all elbow pain stems from epicondylitis. In our clinical evaluation at our [elbow conditions clinic](/conditions/elbow-conditions), we rule out alternative pathologies that mimic these conditions:
+Not all elbow pain stems from epicondylitis. In our clinical evaluation at our [elbow conditions clinic](/conditions/elbow-conditions), we rule out alternative pathologies that mimic these conditions: You can also read our related guide on [groin pain](https://drniharmodi.com/blog/groin-pain-in-athletes-explained) for additional context.
 
 1. **Radial Tunnel Syndrome:** Compression of the posterior interosseous nerve (PIN). The pain is located about 3–4 cm distal to the lateral epicondyle in the supinator muscle belly and is often mistaken for recalcitrant tennis elbow. [7]
 2. **Cervical Radiculopathy (Pinched Nerve in Neck):** Herniated discs at C5-C6 or C6-C7 can radiate pain down the arm to the lateral or medial elbow. A focused neck examination and Spurling's test differentiate spinal origins.
@@ -248,4 +248,4 @@ A standard compressive sleeve provides warmth and mild proprioceptive feedback. 
 12. Coombes BK, et al. "Efficacy and safety of corticosteroid injections and other injections for management of tendinopathy: a systematic review of randomised controlled trials." *The Lancet.* 2010;376(9754):1751–1767. <https://doi.org/10.1016/S0140-6736(10)61160-9>
 13. Peerbooms JC, et al. "Positive effect of an autologous platelet concentrate in lateral epicondylitis in a double-blind randomised controlled trial: platelet-rich plasma versus corticosteroid injection with a 1-year follow-up." *American Journal of Sports Medicine.* 2010;38(2):255–262. <https://doi.org/10.1177/0363546509355445>
 14. Baker CL, et al. "Arthroscopic classification and treatment of lateral epicondylitis: two-year review." *Journal of Shoulder and Elbow Surgery.* 2000;9(6):475–482. <https://doi.org/10.1067/mse.2000.109383>
-15. Vangsness CT, Jobe FW. "Surgical treatment of medial epicondylitis. Results in 35 elbows." *Journal of Bone and Joint Surgery (Br).* 1991;73(3):409–411. <https://doi.org/10.1302/0301-620X.73B3.2033271>
+15. Vangsness CT, Jobe FW. "Surgical treatment of medial epicondylitis. Results in 35 elbows." *Journal of Bone and Joint Surgery (Br).* 1991;73(3):409–411. <https://doi.org/10.1302/0301-620X.73B3.2033271> You can also read our related guide on [knee surgery](https://drniharmodi.com/procedures/knee-surgery) for additional context.

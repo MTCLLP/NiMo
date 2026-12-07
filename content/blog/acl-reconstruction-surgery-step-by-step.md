@@ -177,7 +177,7 @@ Learn more about keyhole interventions at our specialized [arthroscopy surgeon c
 
 ## What Happens Right After Surgery? (The First 48 Hours)
 
-Modern fast-track surgical protocols emphasize early mobility, effective multimodal analgesia, and patient independence: [14]
+Modern fast-track surgical protocols emphasize early mobility, effective multimodal analgesia, and patient independence: [14] You can also read our related guide on [shoulder rehab exercises at home](https://drniharmodi.com/blog/shoulder-rehab-exercises-at-home) for additional context.
 
 ```text
 ┌─────────────────────────────────────────────────────────────────────────────┐
@@ -222,7 +222,7 @@ For an exhaustive stage-by-stage breakdown of exercises, precautions, and return
 
 ## Potential Complications and How They Are Prevented
 
-In the hands of an experienced sports medicine surgeon, arthroscopic ACL reconstruction has a complication rate of under 1–2%: [1, 16]
+In the hands of an experienced sports medicine surgeon, arthroscopic ACL reconstruction has a complication rate of under 1–2%: [1, 16] You can also read our related guide on [frequently asked questions](https://drniharmodi.com/faqs) for additional context.
 
 1. **Graft Failure / Re-Tear (4–8% overall risk):** Most commonly caused by premature return to pivoting sports before biological graft maturation (which requires 9 to 12 months), non-anatomical tunnel drilling, or unaddressed secondary joint laxity. [16, 17]
 2. **Knee Stiffness (Arthrofibrosis):** Prevented by avoiding surgery during acute inflammation and enforcing immediate postoperative restoration of terminal extension (0°).

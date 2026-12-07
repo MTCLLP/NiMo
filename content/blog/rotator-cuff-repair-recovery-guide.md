@@ -63,7 +63,7 @@ The primary goal of Phase 1 is **protecting tendon-to-bone integration while pre
 
 1. **Elbow, Wrist & Hand Range of Motion:** Actively bend and straighten your elbow, rotate your wrist, and squeeze a soft therapy ball 4 to 5 times daily. This prevents forearm muscle atrophy and helps pump lymphatic fluid out of the extremity to prevent dependent hand swelling.
 2. **Pendulum Exercises (Codman's Exercises):** Bend forward at your waist and support your torso with your healthy arm, letting your operated arm dangle completely limp toward the floor like a relaxed pendulum. Using the momentum of your swaying body, *not your shoulder muscles,* gently move your arm in small clockwise and counter-clockwise circles. [8]
-3. **Passive External Rotation & Forward Elevation:** Performed exclusively by a trained sports physiotherapist or using your non-operated arm to gently guide the operated limb within safe degree limits (typically restricted to 30° external rotation and 90°–120° forward flexion initially). [4, 8]
+3. **Passive External Rotation & Forward Elevation:** Performed exclusively by a trained sports physiotherapist or using your non-operated arm to gently guide the operated limb within safe degree limits (typically restricted to 30° external rotation and 90°–120° forward flexion initially). [4, 8] You can also read our related guide on [hand injuries](https://drniharmodi.com/blog/wrist-and-hand-injuries-in-sports) for additional context.
 
 ---
 
@@ -207,4 +207,4 @@ Modern [arthroscopic keyhole repair](/blog/shoulder-pain-from-diagnosis-to-full-
 17. Boileau P, Brassart N, Watkinson DJ, Carles M, Hatzidakis AM, Krishnan SG. Arthroscopic repair of full-thickness tears of the supraspinatus: does the tendon really heal? *J Bone Joint Surg Am*. 2005;87(6):1229-1240.
 18. Bishop JY, Santiago-Torres JE, Rimmke N, Flanigan DC. Smoking predisposes to rotator cuff pathology and affects outcomes: a systematic review. *Arthroscopy*. 2015;31(6):1198-1205.
 19. Bedi A, Fox AJ, Harris PE, et al. Diabetes mellitus impairs tendon-bone healing after rotator cuff repair. *J Shoulder Elbow Surg*. 2010;19(7):978-988.
-20. American Academy of Orthopaedic Surgeons (AAOS). Management of Rotator Cuff Injuries Clinical Practice Guideline. Published 2019.
+20. American Academy of Orthopaedic Surgeons (AAOS). Management of Rotator Cuff Injuries Clinical Practice Guideline. Published 2019. You can also read our related guide on [restoration techniques](https://drniharmodi.com/blog/cartilage-injuries-and-restoration-techniques) for additional context.

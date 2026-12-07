@@ -66,7 +66,7 @@ Sports science demonstrates that it is rarely the high absolute workload itself 
 
 ## Most Common Weekend Warrior Injuries
 
-Overuse injuries differ from acute contact collisions: they occur when repetitive microtrauma exceeds the tissue's biological repair threshold over time: [2, 8]
+Overuse injuries differ from acute contact collisions: they occur when repetitive microtrauma exceeds the tissue's biological repair threshold over time: [2, 8] You can also read our related guide on [tennis elbow vs golfer elbow](https://drniharmodi.com/blog/tennis-elbow-vs-golfers-elbow) for additional context.
 
 | Injury Category                           | Anatomical Location                     | Typical Sport / Activity                        | Pathological Mechanism                                                                                   |
 | ----------------------------------------- | --------------------------------------- | ----------------------------------------------- | -------------------------------------------------------------------------------------------------------- |

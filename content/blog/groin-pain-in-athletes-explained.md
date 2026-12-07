@@ -67,7 +67,7 @@ When an athlete makes repetitive high-velocity kicks or side-to-side cuts, enorm
 
 ## The Doha Agreement Classification
 
-In 2014, an international panel of 24 world-leading sports medicine clinicians and orthopaedic surgeons convened in Qatar to establish the **Doha Agreement on terminology and definitions in groin pain in athletes**. [5]
+In 2014, an international panel of 24 world-leading sports medicine clinicians and orthopaedic surgeons convened in Qatar to establish the **Doha Agreement on terminology and definitions in groin pain in athletes**. [5] You can also read our related guide on [stress fractures](https://drniharmodi.com/blog/stress-fractures-recognition-and-healing) for additional context.
 
 Published in the *British Journal of Sports Medicine*, this consensus eliminated obsolete terminology and grouped athletic groin pain into **three distinct categories**:
 
@@ -247,7 +247,7 @@ Explore our surgical capabilities at our dedicated [sports medicine specialist i
 
 ## Differential Diagnosis Comparison Table
 
-Use this quick clinical reference to understand how the primary causes of athletic groin pain differ:
+Use this quick clinical reference to understand how the primary causes of athletic groin pain differ: You can also read our related guide on [hip labral tear](https://drniharmodi.com/blog/hip-labral-tears-and-fai-in-athletes) for additional context.
 
 | Clinical Entity | Primary Pain Location | Key Provocative Test | Typical MRI Finding | Primary Treatment |
 | :--- | :--- | :--- | :--- | :--- |

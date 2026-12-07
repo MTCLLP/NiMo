@@ -39,7 +39,7 @@ In this guide, we break down the definitive differences between knee arthroscopy
 
 ## Head-to-Head Comparison: Arthroscopy vs. Knee Replacement
 
-To understand the core differences at a glance, review this clinical comparison matrix:
+To understand the core differences at a glance, review this clinical comparison matrix: You can also read our related guide on [surgery rehab timeline](https://drniharmodi.com/blog/post-surgery-rehab-timeline-knee) for additional context.
 
 | Feature | Knee Arthroscopy (Keyhole Surgery) | Knee Replacement (Joint Arthroplasty) |
 | :--- | :--- | :--- |
@@ -306,4 +306,4 @@ If you are struggling with chronic knee stiffness, clicking, or debilitating pai
 14. Thorlund JB, et al. "Patient reported outcomes after total knee replacement in younger patients." *BMJ.* 2015;350:h2747. <https://doi.org/10.1136/bmj.h2747>
 15. de Jesus JO, et al. "Accuracy of MRI, MR arthrography, and ultrasound in the diagnosis of rotator cuff tears: a meta-analysis." *American Journal of Roentgenology.* 2009;192(6):1701–1707. <https://doi.org/10.2214/AJR.08.1241>
 16. Husted H, et al. "Fast-track surgery for knee and hip arthroplasty." *Acta Orthopaedica.* 2015;86(sup361):1–39. <https://doi.org/10.3109/17453674.2015.1098679>
-17. Bourne RB, et al. "Patient satisfaction after total knee arthroplasty: who is satisfied and who is not?" *Clinical Orthopaedics and Related Research.* 2010;468(1):57–63. <https://doi.org/10.1007/s11999-009-1119-9>
+17. Bourne RB, et al. "Patient satisfaction after total knee arthroplasty: who is satisfied and who is not?" *Clinical Orthopaedics and Related Research.* 2010;468(1):57–63. <https://doi.org/10.1007/s11999-009-1119-9> You can also read our related guide on [hip impingement](https://drniharmodi.com/blog/hip-impingement-fai-treatment-options) for additional context.

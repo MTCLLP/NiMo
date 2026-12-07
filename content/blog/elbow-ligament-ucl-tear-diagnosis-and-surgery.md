@@ -3,7 +3,7 @@ title: 'Elbow Ligament (UCL) Tears: Diagnosis, Rehab & Tommy John Surgery'
 author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
-date: '2026-12-11'
+date: '2026-12-08'
 draft: false
 description: Inner elbow pain when throwing, bowling, or serving? Learn how elbow UCL tears are diagnosed, when physiotherapy works, and how UCL repair vs Tommy John reconstruction restores stability.
 image: /blog/elbow-ucl-ligament-tear.webp

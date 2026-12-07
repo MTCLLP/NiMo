@@ -49,7 +49,7 @@ The ACL is one of the four ligaments that stabilise the knee. It prevents the sh
 
 ### 2. Meniscus Tear
 
-The [menisci](/blog/meniscus-tear-guide-for-active-patients) are two C-shaped cartilage pads between your thigh bone and shin bone that cushion and absorb shock. A meniscus tear typically happens when you twist or rotate your knee while your foot is planted firmly on the ground, a common movement in cricket batting, tennis, and football.
+The [menisci](/blog/meniscus-tear-guide-for-active-patients) are two C-shaped cartilage pads between your thigh bone and shin bone that cushion and absorb shock. A meniscus tear typically happens when you twist or rotate your knee while your foot is planted firmly on the ground, a common movement in cricket batting, tennis, and football. You can also read our related guide on [ankle sprain](https://drniharmodi.com/blog/ankle-sprains-grades-treatment-prevention) for additional context.
 
 **What you might feel:** Pain on the inner or outer side of the knee, swelling that builds up over 1-2 days, a clicking or locking sensation, and difficulty fully straightening or bending the knee. [3]
 
@@ -61,7 +61,7 @@ The MCL runs along the inner side of the knee and is most commonly injured by a 
 
 ### 4. Patellar Tendinopathy ("Jumper's Knee")
 
-The patellar tendon connects the kneecap to the shin bone and is essential for jumping, running, and kicking. Repeated overloading of this tendon, common in volleyball, basketball, and athletics, can cause micro-tears and inflammation, a condition known as patellar tendinopathy.
+The patellar tendon connects the kneecap to the shin bone and is essential for jumping, running, and kicking. Repeated overloading of this tendon, common in volleyball, basketball, and athletics, can cause micro-tears and inflammation, a condition known as patellar tendinopathy. You can also read our related guide on [patellofemoral pain syndrome](https://drniharmodi.com/blog/patellofemoral-pain-syndrome-runners-knee) for additional context.
 
 **What you might feel:** A dull, aching pain just below the kneecap, especially when jumping, running downstairs, or after prolonged sitting with knees bent. [5]
 

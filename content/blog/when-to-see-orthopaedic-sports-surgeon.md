@@ -55,7 +55,7 @@ An inability to put weight through an injured leg following trauma should always
 
 ### 5. A Feeling That the Joint Is "Giving Way"
 
-Instability, a recurring sense that the knee or ankle might buckle or give way, particularly during activity, is an important symptom. It suggests the joint's dynamic stabilising structures (ligaments, muscles, tendons) are not functioning normally. This is common with ACL tears, and persistent instability can cause progressive damage to other structures within the joint over time. [3]
+Instability, a recurring sense that the knee or ankle might buckle or give way, particularly during activity, is an important symptom. It suggests the joint's dynamic stabilising structures (ligaments, muscles, tendons) are not functioning normally. This is common with ACL tears, and persistent instability can cause progressive damage to other structures within the joint over time. [3] You can also read our related guide on [elbow arthroscopy](https://drniharmodi.com/blog/elbow-arthroscopy-what-to-expect) for additional context.
 
 ### 6. Pain That Does Not Improve After 2-3 Weeks
 
@@ -63,7 +63,7 @@ As a general rule, significant soft-tissue injuries should improve meaningfully 
 
 ### 7. Recurrent Pain in the Same Location
 
-A pattern of pain that keeps returning to the same area, for example, persistent pain along the inner or outer knee that flares up with sport and settles briefly but never fully resolves, suggests the underlying problem has not been adequately addressed. Recurring pain can indicate a structural injury (such as a partial meniscus tear), overuse pathology (such as tendinopathy), or an alignment issue. [4]
+A pattern of pain that keeps returning to the same area, for example, persistent pain along the inner or outer knee that flares up with sport and settles briefly but never fully resolves, suggests the underlying problem has not been adequately addressed. Recurring pain can indicate a structural injury (such as a partial meniscus tear), overuse pathology (such as tendinopathy), or an alignment issue. [4] You can also read our related guide on [common sports knee injuries](https://drniharmodi.com/blog/understanding-common-sports-knee-injuries) for additional context.
 
 ### 8. You Cannot Return to Your Previous Level of Activity
 
@@ -153,4 +153,4 @@ If you are unsure whether your injury warrants a specialist opinion, it is alway
 5. Brukner P, Khan K. *Clinical Sports Medicine.* 5th ed. McGraw-Hill, 2017. ISBN: 9781760421663
 6. Bahr R, Maehlum S. *Clinical Guide to Sports Injuries.* Human Kinetics, 2004. ISBN: 9780736041171
 7. Paschos NK. "Anterior cruciate ligament reconstruction and knee osteoarthritis." *World Journal of Orthopedics.* 2017;8(3):212–217. [https://doi.org/10.Orthopaedics.i3.212](https://doi.org/10.5312/wjo.v8.i3.212)
-8. Pujol N, et al. "Meniscal repair versus meniscectomy for isolated meniscal lesions in active young adult patients." *Knee Surgery, Sports Traumatology, Arthroscopy.* 2015;23(1):116–121. <https://doi.org/10.1007/s00167-014-3245-0>
+8. Pujol N, et al. "Meniscal repair versus meniscectomy for isolated meniscal lesions in active young adult patients." *Knee Surgery, Sports Traumatology, Arthroscopy.* 2015;23(1):116–121. <https://doi.org/10.1007/s00167-014-3245-0> You can also read our related guide on [meniscus repair](https://drniharmodi.com/blog/meniscus-repair-vs-removal) for additional context.

@@ -38,7 +38,7 @@ useHead({
             The shoulder is the most mobile joint in the body, which also makes it the most susceptible to dislocation. A dislocation occurs when the head of the upper arm bone (humerus) is forced out of the shoulder socket (glenoid).
           </p>
           <p>
-            Whether it's a first-time dislocation from a sports injury or recurrent instability where the shoulder slips out frequently, Dr. Nihar Modi provides personalized treatment plans to restore stability and function.
+            Whether it's a first-time dislocation from a <a href="https://drniharmodi.com/conditions/sports-injuries">sports injury</a> or recurrent instability where the shoulder slips out frequently, Dr. Nihar Modi provides personalized treatment plans to restore stability and function.
           </p>
 
           <h2 class="text-2xl font-bold text-gray-800 mt-12 mb-4">

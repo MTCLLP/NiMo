@@ -26,7 +26,7 @@ tags:
 
 If you have been told you have a meniscus tear or if you are experiencing unexplained knee pain, locking, or swelling after a sports injury,  you are not alone. Meniscus tears are among the most common knee injuries seen in active individuals, and the good news is that with the right diagnosis and treatment, most people can return to the activities they love.
 
-This guide explains what the meniscus is, how it gets injured, what to expect in terms of symptoms, and your treatment options.
+This guide explains what the meniscus is, how it gets injured, what to expect in terms of symptoms, and your [treatment options](https://drniharmodi.com/blog/hip-impingement-fai-treatment-options).
 
 ---
 

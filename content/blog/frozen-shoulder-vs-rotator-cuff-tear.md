@@ -172,7 +172,7 @@ Applying the wrong treatment can significantly prolong your recovery. Here is ho
 
 1. **Kinetic Chain Physical Therapy:** Restoring periscapular balance, serratus anterior activation, and thoracic spine mobility to offload the subacromial space. [15]
 2. **Biological Therapies:** Platelet-Rich Plasma (PRP) injections can promote cellular repair in partial-thickness tendinopathies that have failed physical therapy. [20]
-3. **Arthroscopic Rotator Cuff Repair:** For full-thickness tears with progressive weakness or acute traumatic tears in active individuals, arthroscopic suture anchor fixation re-anchors the tendon to bone before irreversible muscle retraction occurs. [6, 11]
+3. **Arthroscopic Rotator Cuff Repair:** For full-thickness tears with progressive weakness or acute traumatic tears in active individuals, arthroscopic suture anchor fixation re-anchors the tendon to bone before irreversible muscle retraction occurs. [6, 11] You can also read our related guide on [hip labral tear](https://drniharmodi.com/blog/hip-labral-tears-and-fai-in-athletes) for additional context.
 
 Explore our full clinical guide on [non-surgical options for shoulder pain](/blog/non-surgical-options-for-shoulder-pain) to understand conservative protocols in detail.
 

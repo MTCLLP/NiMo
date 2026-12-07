@@ -24,6 +24,11 @@ useSchemaOrg([
       "Specialist evaluation and treatment are provided for sports injuries, knee ligament tears (ACL, PCL), meniscus injuries, shoulder dislocations, rotator cuff tears, cartilage lesions, and joint arthritis.",
   }),
   defineQuestion({
+    name: "Is a Sports Orthopedic Surgeon different from a regular Orthopedic Doctor?",
+    acceptedAnswer:
+      "No. Every Sports Orthopedic Surgeon is first a fully qualified Orthopedic Surgeon (M.S. / D.N.B. Orthopaedics) trained to treat everyday fractures, arthritis, back and joint pain, and joint replacements for patients of all ages—with additional fellowship training in minimally invasive keyhole (arthroscopic) sports surgery.",
+  }),
+  defineQuestion({
     name: "How can I book an appointment or MRI review with Dr. Nihar Modi?",
     acceptedAnswer:
       "Appointments and clinical MRI reviews can be arranged directly by calling or sending a WhatsApp message to +91 98330 66702, or through the appointment booking form on drniharmodi.com.",

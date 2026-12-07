@@ -121,7 +121,7 @@ However, individuals who wish to return to sports involving cutting and pivoting
 
 ### ACL Reconstruction Surgery
 
-[ACL reconstruction](/procedures/ligament-reconstruction-mumbai) is a well-established, keyhole ([arthroscopic](/procedures/arthroscopy-surgeon-mumbai)) surgical procedure in which the torn ligament is replaced with a graft, a piece of tendon taken from elsewhere in the body.
+[ACL reconstruction](/procedures/ligament-reconstruction-mumbai) is a well-established, keyhole ([arthroscopic](/procedures/arthroscopy-surgeon-mumbai)) surgical procedure in which the torn ligament is replaced with a graft, a piece of tendon taken from elsewhere in the body. You can also read our related guide on [elbow arthroscopy](https://drniharmodi.com/blog/elbow-arthroscopy-what-to-expect) for additional context.
 
 **Common graft choices include:**
 

@@ -3,7 +3,7 @@ title: 'CAM vs. Pincer Hip Impingement (FAI): Differences, Symptoms & Treatment'
 author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
-date: '2026-12-18'
+date: '2026-12-15'
 draft: false
 description: Confused between CAM and Pincer Femoroacetabular Impingement (FAI)? Compare ball vs socket anatomy, alpha angle X-ray measurements, cartilage wear patterns, and hip arthroscopy.
 image: /blog/cam-vs-pincer-fai-hip.webp

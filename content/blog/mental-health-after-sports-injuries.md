@@ -168,7 +168,7 @@ True orthopaedic recovery requires systematically dismantling this fear before f
 
 ## Evidence-Based Psychological Strategies for Injured Athletes
 
-Just as we prescribe progressive resistance training for the quadriceps and rotator cuff, we must prescribe active psychological conditioning for the central nervous system: [1, 15]
+Just as we prescribe progressive resistance training for the quadriceps and rotator cuff, we must prescribe active psychological conditioning for the central nervous system: [1, 15] You can also read our related guide on [shoulder rehab exercises at home](https://drniharmodi.com/blog/shoulder-rehab-exercises-at-home) for additional context.
 
 ```text
  ╔═══════════════════════════════════════════════════════════════╗

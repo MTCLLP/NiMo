@@ -24,7 +24,7 @@ tags:
   - orthopaedic surgeon Mumbai
 ---
 
-Surgery is not the first answer for most cases of shoulder pain,  and in many situations, it is not needed at all. Most shoulder conditions, including rotator cuff tendinopathy, mild impingement, frozen shoulder, and even some partial tendon tears, can be managed effectively with non-surgical approaches.
+Surgery is not the first answer for most cases of shoulder pain,  and in many situations, it is not needed at all. Most [shoulder conditions](https://drniharmodi.com/conditions/shoulder-conditions), including rotator cuff tendinopathy, mild impingement, frozen shoulder, and even some partial tendon tears, can be managed effectively with non-surgical approaches.
 
 This article provides an honest, evidence-based overview of available non-surgical treatments for shoulder pain, what each involves, and when they are most likely to help.
 
@@ -118,7 +118,7 @@ Injections performed under ultrasound guidance allow the doctor to see exactly w
 
 ## 5. Hydrodistension (for Frozen Shoulder)
 
-Hydrodistension is a specific procedure used for frozen shoulder (adhesive capsulitis). Under image guidance, a mixture of local anaesthetic, steroid, and saline is injected into the shoulder joint capsule to stretch and distend it. Evidence supports this as an effective treatment for frozen shoulder, providing faster pain relief and recovery of movement than physiotherapy alone in the early stages. [7]
+Hydrodistension is a specific procedure used for frozen shoulder (adhesive capsulitis). Under image guidance, a mixture of local anaesthetic, steroid, and saline is injected into the shoulder joint capsule to stretch and distend it. Evidence supports this as an effective treatment for frozen shoulder, providing faster pain relief and recovery of movement than physiotherapy alone in the early stages. [7] You can also read our related guide on [orthopaedic recovery](https://drniharmodi.com/blog/nutrition-for-faster-orthopaedic-recovery) for additional context.
 
 ---
 

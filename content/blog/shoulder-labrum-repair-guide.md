@@ -79,7 +79,7 @@ Less frequent than anterior tears, posterior labral injuries are prevalent among
 
 ## Symptoms: How to Know If You Have a Labral Tear
 
-Because the labrum is buried deep within the joint capsule, labral tears rarely cause visible external swelling. Instead, patients typically experience mechanical and functional warning signs: [3, 11]
+Because the labrum is buried deep within the joint capsule, labral tears rarely cause visible external swelling. Instead, patients typically experience mechanical and functional warning signs: [3, 11] You can also read our related guide on [rotator cuff injuries](https://drniharmodi.com/blog/rotator-cuff-injuries-in-sports) for additional context.
 
 - **Mechanical Catching & Clicking:** A sharp, audible pop or catching sensation during arm rotation or overhead reaches.
 - **Pain with Specific Arm Positions:** Discomfort when lifting the arm overhead, reaching across the chest, or reaching into the back seat of a car.
@@ -126,7 +126,7 @@ In select older overhead patients or recreational athletes with complex Type II 
 
 ## Staged Rehabilitation Timeline After Labrum Repair
 
-Tendon and cartilage healing requires careful biological protection. Here is what to expect phase by phase: [17, 18]
+Tendon and cartilage healing requires careful biological protection. Here is what to expect phase by phase: [17, 18] You can also read our related guide on [non surgical options](https://drniharmodi.com/blog/non-surgical-options-for-shoulder-pain) for additional context.
 
 | Recovery Phase               | Timeline       | Primary Objective                                      | Motion & Exercise Guidelines                                                                                                                                 |
 | ---------------------------- | -------------- | ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |

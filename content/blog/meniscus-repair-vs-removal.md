@@ -75,7 +75,7 @@ In an adult, the meniscus does not receive uniform circulation. Instead, blood v
 
 ## Head-to-Head Comparison: Meniscus Repair vs. Removal
 
-The following matrix contrasts the essential differences between arthroscopic repair and arthroscopic partial meniscectomy (APM):
+The following matrix contrasts the essential differences between arthroscopic repair and arthroscopic partial meniscectomy (APM): You can also read our related guide on [sport after hip](https://drniharmodi.com/blog/return-to-sport-after-hip-surgery) for additional context.
 
 | Feature | Meniscus Repair (Preservation) | Partial Meniscectomy (Removal / Trimming) |
 | :--- | :--- | :--- |

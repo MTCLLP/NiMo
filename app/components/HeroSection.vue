@@ -53,7 +53,9 @@ onMounted(() => {
           <p
             class="hero-text-line text-lg md:text-xl text-gray-600 mb-10 max-w-xl font-light"
           >
-            Helping You Move Better, Recover Faster, Live Stronger.
+            Comprehensive orthopedic care for everyday joint pain, fractures,
+            and arthritis, alongside specialized keyhole sports surgery for
+            patients of all ages.
           </p>
 
           <div class="hero-text-line flex flex-wrap gap-4 mb-16">

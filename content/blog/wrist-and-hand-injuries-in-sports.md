@@ -84,7 +84,7 @@ INITIAL X-RAY NEGATIVE                                               DISPLACED /
 
 ### 2. Triangular Fibrocartilage Complex (TFCC) Tears
 
-The TFCC is the "meniscus of the wrist." Located on the pinky (ulnar) side of the wrist, this fibrocartilaginous disc and ligamentous suspension cushions loads between the ulna and carpus, stabilises the distal radioulnar joint (DRUJ), and allows smooth forearm rotation (pronation/supination). [7]
+The TFCC is the "meniscus of the wrist." Located on the pinky (ulnar) side of the wrist, this fibrocartilaginous disc and ligamentous suspension cushions loads between the ulna and carpus, stabilises the distal radioulnar joint (DRUJ), and allows smooth forearm rotation (pronation/supination). [7] You can also read our related guide on [meniscus tears](https://drniharmodi.com/blog/meniscus-tear-guide-for-active-patients) for additional context.
 
 - **Injury Mechanism:** Acute tears occur during violent wrist twisting under axial load (such as a golfer striking a buried ball or tree root, a batsman jarring a cricket shot, or a fall with the wrist hyper-pronated). Repetitive impact in gym callisthenics, tennis, or gymnastics also causes degenerative wear.
 - **Hallmark Symptoms:** Ulnar-sided wrist pain aggravated by twisting actions (opening door knobs, wringing towels, or golf follow-through), painful clicking or popping, and reduced grip strength.
@@ -259,4 +259,4 @@ If left untreated or splinted inconsistently, the torn extensor tendon heals in 
 11. Stener B. "Displacement of the ruptured ulnar collateral ligament of the metacarpophalangeal joint of the thumb: a clinical and anatomical study." *Journal of Bone and Joint Surgery (Br).* 1962;44(4):869–879. <https://doi.org/10.1302/0301-620X.44B4.869>
 12. Doyle JR. "Extensor tendon injuries." *Hand Clinics.* 1995;11(3):395–407. <https://doi.org/10.1016/S0749-0712(21)00305-6>
 13. Feehan LM, Bassett K. "Is there an evidence-based method for treating closed fractures of the metacarpal neck? A systematic review." *Journal of Hand Therapy.* 2004;17(2):274–287. <https://doi.org/10.1197/j.jht.2004.02.012>
-14. Geissler WB. "Operative management of sports-related wrist injuries." *Clinics in Sports Medicine.* 2008;27(2):281–306. <https://doi.org/10.1016/j.csm.2007.12.006>
+14. Geissler WB. "Operative management of sports-related wrist injuries." *Clinics in Sports Medicine.* 2008;27(2):281–306. <https://doi.org/10.1016/j.csm.2007.12.006> You can also read our related guide on [orthopaedic blog](https://drniharmodi.com/blog) for additional context.

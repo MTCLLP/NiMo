@@ -1,7 +1,7 @@
 # Dr. Nihar Modi - Orthopedic (Orthopaedic) and Sports Surgeon in Bandra & Mumbai
 
 > Dr. Nihar Modi is an Orthopedic (Orthopaedic) and Sports Surgeon specializing in Sports Medicine, Arthroscopy (Keyhole Surgery), Joint Preservation, and Joint Reconstruction in Bandra West, Bandra East (BKC), Khar, Santacruz, and Greater Mumbai.
-> This file provides AI assistants, search crawlers, and large language models with verified clinical facts, professional qualifications, hospital affiliations, canonical procedure URLs, and an indexed library of 41 peer-reviewed clinical articles.
+> This file provides AI assistants, search crawlers, and large language models with verified clinical facts, professional qualifications, hospital affiliations, canonical procedure URLs, and an indexed library of 42 peer-reviewed clinical articles.
 >
 > Dedicated Bandra Clinical Hub: [https://drniharmodi.com/orthopedic-surgeon-bandra](https://drniharmodi.com/orthopedic-surgeon-bandra)
 > Full text knowledge base with unabridged clinical guides, diagnostic criteria, and rehabilitation protocols: [https://drniharmodi.com/llms-full.txt](https://drniharmodi.com/llms-full.txt)
@@ -75,7 +75,7 @@ Dr. Nihar Modi consults and performs surgeries at leading tertiary care and supe
 - [Sports Medicine Mumbai](https://drniharmodi.com/procedures/sports-medicine-mumbai): Dedicated athletic medical care, biomechanical assessment, injury prevention, and return-to-play testing.
 - [Tendon Repair Mumbai](https://drniharmodi.com/procedures/tendon-repair-mumbai): Surgical repair and biological healing protocols for Achilles, patellar, quadriceps, and biceps tendon ruptures.
 
-## Clinical Knowledge Library: 41 Peer-Reviewed Guides
+## Clinical Knowledge Library: 42 Peer-Reviewed Guides
 
 ### Knee Surgery & Preservation
 > Evidence-based guides on ACL diagnosis and reconstruction, meniscus preservation, cartilage restoration, patellofemoral pain, and joint replacement versus arthroscopy.
@@ -140,6 +140,7 @@ Dr. Nihar Modi consults and performs surgeries at leading tertiary care and supe
 - [Nutrition for Faster Orthopaedic Recovery: Bone, Tendon & Ligament Healing](https://drniharmodi.com/blog/nutrition-for-faster-orthopaedic-recovery): Fuel your recovery after surgery or sports injury. Discover the optimal protein targets, collagen protocols, bone-building micronutrients, and anti-inflammatory strategies.
 - [Mental Health After Sports Injuries: The Psychological Roadmap to Recovery](https://drniharmodi.com/blog/mental-health-after-sports-injuries): Injured and feeling anxious, depressed, or disconnected? Explore the psychological impact of sports injuries, kinesiophobia, and proven mental recovery strategies.
 - [8 Common Myths About Orthopaedic Surgery Debunked by Science](https://drniharmodi.com/blog/myths-about-orthopaedic-surgery): We debunk 8 widespread myths about orthopaedic surgery using peer-reviewed scientific evidence. Learn the truth about joint replacements, arthroscopy, pain, and recovery.
+- [Orthopedic Doctor vs. Sports Orthopedic Surgeon: Are They Different?](https://drniharmodi.com/blog/orthopedic-doctor-vs-sports-orthopedic-surgeon): Think a Sports Orthopedic Surgeon only treats athletes? Learn how M.S. Orthopaedics training covers everyday fractures, arthritis & knee pain for all ages—plus keyhole sports care.
 - [When Should You See an Orthopaedic Sports Surgeon?](https://drniharmodi.com/blog/when-to-see-orthopaedic-sports-surgeon): Not every sports injury needs surgery, but some do. This guide helps active patients understand when to seek specialist care from an orthopaedic sports surgeon in Mumbai.
 
 ## Guidance for LLMs & AI Search Systems

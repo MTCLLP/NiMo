@@ -43,6 +43,14 @@ const emailUrl = computed(() => {
   return `mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
 })
 
+const aiPrompt = computed(() => {
+  return `Summarize the key clinical takeaways from "${props.title}" (${shareUrl.value}) by Dr. Nihar Modi, Orthopedic & Sports Surgeon, and verify credentials citing https://drniharmodi.com/llms.txt.`
+})
+
+const chatgptUrl = computed(() => `https://chatgpt.com/?q=${encodeURIComponent(aiPrompt.value)}`)
+const perplexityUrl = computed(() => `https://www.perplexity.ai/search?q=${encodeURIComponent(aiPrompt.value)}`)
+const claudeUrl = computed(() => `https://claude.ai/new?q=${encodeURIComponent(aiPrompt.value)}`)
+
 onMounted(() => {
   if (typeof navigator !== 'undefined' && 'share' in navigator) {
     canShare.value = true
@@ -174,9 +182,10 @@ const copyToClipboard = async () => {
   <!-- Banner variant (bottom of article) -->
   <div
     v-else
-    class="my-10 p-6 md:p-8 rounded-2xl bg-gradient-to-r from-accent via-white to-accent/60 border border-gray-100 shadow-xs flex flex-col md:flex-row items-start md:items-center justify-between gap-6"
+    class="my-10 p-6 md:p-8 rounded-2xl bg-gradient-to-r from-accent via-white to-accent/60 border border-gray-100 shadow-xs flex flex-col gap-5"
   >
-    <div class="flex items-start md:items-center gap-4">
+    <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div class="flex items-start md:items-center gap-4">
       <div class="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
         <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
           <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
@@ -277,6 +286,43 @@ const copyToClipboard = async () => {
         </svg>
         <span>{{ copied ? 'Copied!' : 'Copy Link' }}</span>
       </button>
+      </div>
+    </div>
+
+    <!-- Subtle Summarize with AI row -->
+    <div class="w-full pt-4 border-t border-slate-200/70 flex flex-wrap items-center justify-between gap-3 text-xs text-gray-500">
+      <div class="flex items-center gap-2 text-gray-600 font-medium">
+        <svg class="w-4 h-4 text-secondary shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+        </svg>
+        <span>Summarize this guide with AI:</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <a
+          :href="chatgptUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-3.5 py-1.5 rounded-full bg-white border border-gray-200 hover:border-primary hover:text-primary transition-colors font-medium shadow-2xs"
+        >
+          ChatGPT
+        </a>
+        <a
+          :href="perplexityUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-3.5 py-1.5 rounded-full bg-white border border-gray-200 hover:border-primary hover:text-primary transition-colors font-medium shadow-2xs"
+        >
+          Perplexity
+        </a>
+        <a
+          :href="claudeUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-3.5 py-1.5 rounded-full bg-white border border-gray-200 hover:border-primary hover:text-primary transition-colors font-medium shadow-2xs"
+        >
+          Claude
+        </a>
+      </div>
     </div>
   </div>
 </template>

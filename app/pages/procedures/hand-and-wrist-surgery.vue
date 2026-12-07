@@ -57,7 +57,7 @@ useHead({
             Treatment Philosophy
           </h2>
           <p>
-            The goal is always to restore maximum function with the least invasive approach possible. Many hand and wrist conditions can be successfully treated with conservative measures such as splinting, medications, or hand therapy. When surgery is necessary, advanced microsurgical techniques are utilized for precise repair and faster recovery.
+            The goal is always to restore maximum function with the least invasive approach possible. Many hand and wrist conditions can be successfully treated with conservative measures such as splinting, medications, or hand therapy. When surgery is necessary, advanced microsurgical techniques are utilized for precise repair and <a href="https://drniharmodi.com/procedures/arthroscopy-surgeon-mumbai">faster recovery</a>.
           </p>
         </div>
 

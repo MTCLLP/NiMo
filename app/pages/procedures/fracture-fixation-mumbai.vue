@@ -39,7 +39,7 @@ useHead({
             A severe bone fracture can be a traumatic and life-altering event. While some fractures can be treated conservatively with a cast or splint, complex fractures—especially those where the bone pieces have shifted out of place (displaced) or shattered—require surgical intervention to ensure proper healing and restore function.
           </p>
           <p>
-            Fracture fixation is an orthopaedic procedure that involves stabilizing the broken bone using specialized hardware. Dr. Nihar Modi utilizes the latest techniques in trauma care to anatomical realign bones, providing the stability necessary for early movement and rehabilitation.
+            Fracture fixation is an <a href="https://drniharmodi.com/procedures">orthopaedic procedure</a> that involves stabilizing the broken bone using specialized hardware. Dr. Nihar Modi utilizes the latest techniques in <a href="https://drniharmodi.com/conditions/fracture-trauma-care">trauma care</a> to anatomical realign bones, providing the stability necessary for early movement and rehabilitation.
           </p>
 
           <h2 class="text-2xl font-bold text-gray-800 mt-12 mb-4">

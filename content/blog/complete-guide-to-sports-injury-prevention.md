@@ -153,7 +153,7 @@ Athletes returning from a prior sprain or strain often harbour subtle compensati
 
 ## Your 15-Minute Daily / Weekly Prevention Blueprint
 
-Incorporate this structured routine directly into your weekly training schedule:
+Incorporate this structured routine directly into your weekly training schedule: You can also read our related guide on [band syndrome](https://drniharmodi.com/blog/it-band-syndrome-causes-and-fixes) for additional context.
 
 | Day / Session                        | Focus Area                    | Key Exercises & Drills                                                                                                  |
 | ------------------------------------ | ----------------------------- | ----------------------------------------------------------------------------------------------------------------------- |

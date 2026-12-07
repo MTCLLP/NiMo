@@ -233,7 +233,7 @@ Explore all conservative strategies in our article on [non-surgical options for 
 
 ## Level 4: Minimally Invasive Shoulder Arthroscopy
 
-When conservative management fails to relieve symptoms after a structured 3 to 6-month trial, or when an active patient sustains an acute full-thickness rotator cuff tear, minimally invasive **shoulder arthroscopy** is the definitive standard of care. [28]
+When conservative management fails to relieve symptoms after a structured 3 to 6-month trial, or when an active patient sustains an acute full-thickness rotator cuff tear, minimally invasive **shoulder arthroscopy** is the definitive standard of care. [28] You can also read our related guide on [elbow arthroscopy](https://drniharmodi.com/blog/elbow-arthroscopy-what-to-expect) for additional context.
 
 ```text
                     SHOULDER ARTHROSCOPY PORTALS
@@ -258,7 +258,7 @@ Explore our advanced surgical options at our dedicated [shoulder arthroscopy in 
 
 ## Recovery Timelines & What to Expect
 
-Recovery varies depending on whether your treatment was non-surgical or involved structural surgical repair:
+Recovery varies depending on whether your treatment was non-surgical or involved structural surgical repair: You can also read our related guide on [rotator cuff repair recovery](https://drniharmodi.com/blog/rotator-cuff-repair-recovery-guide) for additional context.
 
 | Procedure / Condition | Initial Protection Phase | Active Strengthening | Full Unrestricted Sports / Heavy Labour |
 | :--- | :--- | :--- | :--- |

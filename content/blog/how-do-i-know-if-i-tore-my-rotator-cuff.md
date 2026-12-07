@@ -101,7 +101,7 @@ Patients frequently point to the outer side of their upper arm—about halfway d
 Because of dermatomal referral patterns, pain from an inflamed or torn supraspinatus tendon travels down the axillary and suprascapular nerve pathways into the middle deltoid region. [3] If your pain is localized precisely to the top of your collarbone, it is more likely an acromioclavicular (AC) joint issue; if it radiates past your elbow into your fingers with tingling, it is often a pinched nerve in the cervical spine.
 
 ### 2. Severe Night Pain and Inability to Sleep on the Shoulder
-Night pain is one of the most reliable and disruptive symptoms of a rotator cuff tear. [2] 
+Night pain is one of the most reliable and disruptive symptoms of a [rotator cuff tear](https://drniharmodi.com/blog/frozen-shoulder-vs-rotator-cuff-tear). [2] 
 
 When you stand or sit during the day, gravity pulls your arm gently downward, providing passive decompression to the subacromial space. When you lie flat in bed:
 - The humerus settles backward and upward.
@@ -129,7 +129,7 @@ A healthy rotator cuff tendon glides silently beneath the acromial roof lubricat
 
 ## At-Home Self-Checks You Can Perform
 
-While an accurate diagnosis requires an in-person orthopaedic assessment, these four physical screening checks can provide valuable clues about tendon integrity:
+While an accurate diagnosis requires an in-person orthopaedic assessment, these four physical screening checks can provide valuable clues about tendon integrity: You can also read our related guide on [hand injuries](https://drniharmodi.com/blog/wrist-and-hand-injuries-in-sports) for additional context.
 
 > [!WARNING]
 > Perform these checks gently and stop immediately if you experience sharp or severe pain. Do not force any joint movement. These maneuvers are screening tools, not substitutes for a formal clinical examination.
@@ -370,4 +370,4 @@ If you suspect you have torn your rotator cuff and want an accurate, evidence-ba
 26. Mohamadi A, et al. "Corticosteroid injections give small and transient pain relief in rotator cuff tendinitis: a meta-analysis." *Journal of Physiotherapy.* 2017;63(2):74–80. <https://doi.org/10.1016/j.jphys.2017.02.007>
 27. Moosmayer S, et al. "Tendon repair compared with physiotherapy in the treatment of full-thickness rotator cuff tears: a randomized, controlled study with 10-year follow-up." *American Journal of Sports Medicine.* 2019;47(10):2486–2493. <https://doi.org/10.1177/0363546519860042>
 28. Vitale MA, et al. "Rotator cuff repair: evolution of surgical techniques and outcomes." *Journal of Bone and Joint Surgery (Am).* 2007;89-A(Suppl 1):S157–S162. <https://doi.org/10.2106/00004623-200702001-00022>
-29. Huberty DP, et al. "Effectiveness and patient satisfaction of arthroscopic treatment of shoulder impingement." *Arthroscopy.* 2009;25(12):1396–1401. <https://doi.org/10.1016/j.arthro.2009.06.001>
+29. Huberty DP, et al. "Effectiveness and patient satisfaction of arthroscopic treatment of shoulder impingement." *Arthroscopy.* 2009;25(12):1396–1401. <https://doi.org/10.1016/j.arthro.2009.06.001> You can also read our related guide on [patellofemoral pain syndrome](https://drniharmodi.com/blog/patellofemoral-pain-syndrome-runners-knee) for additional context.

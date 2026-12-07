@@ -3,7 +3,7 @@ title: 'Elbow Arthritis: Conservative Treatment, Keyhole Surgery & Mobility Reco
 author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Elbow Surgery
-date: '2026-12-15'
+date: '2026-12-11'
 draft: false
 description: Experiencing elbow stiffness, grinding, or locking when bending or straightening your arm? Explore conservative care, arthroscopic osteocapsular debridement (OK procedure), and replacement options.
 image: /blog/elbow-arthritis-treatment.webp

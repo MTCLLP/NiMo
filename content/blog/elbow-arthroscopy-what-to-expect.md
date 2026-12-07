@@ -100,7 +100,7 @@ When conservative measures fail, arthroscopy allows direct access to the undersu
 
 ## Anatomy & Safety: Why Portal Precision Matters
 
-The elbow joint is surrounded by critical neurological structures: the **radial nerve**, **median nerve**, and **ulnar nerve**. [2]
+The elbow joint is surrounded by critical neurological structures: the **radial nerve**, **median nerve**, and **ulnar nerve**. [2] You can also read our related guide on [hand injuries](https://drniharmodi.com/blog/wrist-and-hand-injuries-in-sports) for additional context.
 
 To perform elbow arthroscopy safely, surgeons follow rigorous anatomical protocols established by pioneers like Morrey and O'Driscoll: [8]
 
@@ -147,7 +147,7 @@ To perform elbow arthroscopy safely, surgeons follow rigorous anatomical protoco
 
 ## Week-by-Week Recovery Timeline
 
-Rehabilitation after elbow arthroscopy emphasises **early, controlled movement**. Because the elbow stiffens easily, avoid prolonged casting. [9]
+Rehabilitation after elbow arthroscopy emphasises **early, controlled movement**. Because the elbow stiffens easily, avoid prolonged casting. [9] You can also read our related guide on [know if i tore my rotator](https://drniharmodi.com/blog/how-do-i-know-if-i-tore-my-rotator-cuff) for additional context.
 
 ```text
   ┌────────────────────────────────────────────────────────┐
