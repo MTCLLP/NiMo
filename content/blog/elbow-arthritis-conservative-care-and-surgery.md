@@ -1,16 +1,16 @@
 ---
-title: 'Elbow Arthritis: Conservative Treatment, Keyhole Surgery & Mobility Recovery'
+title: "Elbow Arthritis: Conservative Treatment, Keyhole Surgery & Mobility Recovery"
 author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Elbow Surgery
-date: '2026-12-11'
+date: "2026-12-11"
 draft: false
 description: Experiencing elbow stiffness, grinding, or locking when bending or straightening your arm? Explore conservative care, arthroscopic osteocapsular debridement (OK procedure), and replacement options.
 image: /blog/elbow-arthritis-treatment.webp
 imageAlt: Medical illustration showing elbow osteoarthritis with anterior and posterior osteophyte bone spurs and arthroscopic debridement
 readTime: 10 min read
 seo:
-  title: 'Elbow Arthritis Treatment & Surgery: Conservative Care to Arthroscopy'
+  title: "Elbow Arthritis Treatment & Surgery: Conservative Care to Arthroscopy"
   description: Stiff, painful, or locking elbow? Dr. Nihar Modi explains conservative treatment for elbow arthritis, keyhole bone-spur removal (elbow arthroscopy), and arthroplasty options.
 slug: elbow-arthritis-conservative-care-and-surgery
 tags:
@@ -22,7 +22,6 @@ tags:
   - elbow surgeon Bandra
   - loose bodies in elbow
   - orthopedic surgeon Mumbai
-draft: true
 ---
 
 Unlike the hip and knee—which bear your entire body weight with every single step—the elbow is a non-weight-bearing hinge joint. Because of this, primary wear-and-tear osteoarthritis of the elbow is relatively uncommon in the general population, accounting for only **2% to 3% of all osteoarthritis cases**. [1]
