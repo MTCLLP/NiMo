@@ -176,6 +176,7 @@ const researchThesis =
   "A descriptive study to assess the outcomes of femoral supracondylar focal dome osteotomy for frontal plane knee deformities in children and young adults in a tertiary care hospital";
 
 const publishedArticles = [
+  "International Journal of Surgery Case Reports (Nov 2026) - Spinoglenoid paralabral cyst causing isolated infraspinatus weakness: importance of precise localization and arthroscopic management - a case report (Modi N, Herald J. PMID: 43005788).",
   "International Journal of Research in Orthopaedics (Jan 2026) - From fracture to function: a Baird and Jackson score-based evaluation of bimalleolar ankle injuries.",
   "Journal of Orthopaedic Case Reports (Sep 2025) - Finding the Optimal Balance – Isolated Posterolateral Corner Reconstruction with Allograft Tendon in a Combined Posterolateral Corner-Posterior Cruciate Ligament Injury: A Case Report.",
   "Journal of Clinical Orthopaedics and Trauma (Aug 2025) - Single-incision anatomic technique yields good outcomes in acute and chronic distal biceps avulsions alike.",

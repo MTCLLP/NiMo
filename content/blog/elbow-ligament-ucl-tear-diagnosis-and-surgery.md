@@ -1,16 +1,16 @@
 ---
-title: 'Elbow Ligament (UCL) Tears: Diagnosis, Rehab & Tommy John Surgery'
+title: "Elbow Ligament (UCL) Tears: Diagnosis, Rehab & Tommy John Surgery"
 author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
-date: '2026-12-08'
-draft: false
+date: "2026-12-19"
+draft: true
 description: Inner elbow pain when throwing, bowling, or serving? Learn how elbow UCL tears are diagnosed, when physiotherapy works, and how UCL repair vs Tommy John reconstruction restores stability.
 image: /blog/elbow-ucl-ligament-tear.webp
 imageAlt: Anatomical diagram of the medial ulnar collateral ligament of the elbow and valgus stress in throwing athletes
 readTime: 11 min read
 seo:
-  title: 'Elbow Ligament (UCL) Tear Surgery & Rehab: Diagnosis & Tommy John Guide'
+  title: "Elbow Ligament (UCL) Tear Surgery & Rehab: Diagnosis & Tommy John Guide"
   description: Inner elbow pain during cricket bowling, javelin, or tennis? Dr. Nihar Modi explains elbow UCL tear grades, MRI diagnosis, Thrower’s Ten rehab, and UCL surgery in Mumbai.
 slug: elbow-ligament-ucl-tear-diagnosis-and-surgery
 tags:
@@ -22,7 +22,6 @@ tags:
   - elbow sports surgeon Bandra
   - orthopedic surgeon Mumbai
   - medial elbow instability
-draft: true
 ---
 
 For overhead and throwing athletes—whether a cricket fast bowler or outfielder in Mumbai, a javelin thrower, a competitive tennis server, or a racquet-sport enthusiast—a sudden sharp pain on the **inside (medial) border of the elbow** during ball release can bring athletic performance to an abrupt halt. [1, 2]

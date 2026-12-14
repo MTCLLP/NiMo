@@ -1,16 +1,16 @@
 ---
-title: 'CAM vs. Pincer Hip Impingement (FAI): Differences, Symptoms & Treatment'
+title: "CAM vs. Pincer Hip Impingement (FAI): Differences, Symptoms & Treatment"
 author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
-date: '2026-12-15'
-draft: false
+date: "2026-12-15"
+draft: true
 description: Confused between CAM and Pincer Femoroacetabular Impingement (FAI)? Compare ball vs socket anatomy, alpha angle X-ray measurements, cartilage wear patterns, and hip arthroscopy.
 image: /blog/cam-vs-pincer-fai-hip.webp
 imageAlt: Anatomical comparison of CAM femoral bump impingement vs Pincer acetabular overcoverage in the hip joint
 readTime: 10 min read
 seo:
-  title: 'CAM vs Pincer Hip Impingement (FAI): Key Differences & Treatment'
+  title: "CAM vs Pincer Hip Impingement (FAI): Key Differences & Treatment"
   description: Understand CAM vs Pincer FAI in athletes. Compare ball vs socket bony shapes, labral tear mechanisms, alpha angle X-rays, physiotherapy, and hip arthroscopy.
 slug: cam-vs-pincer-hip-impingement-fai
 tags:
@@ -22,7 +22,6 @@ tags:
   - hip arthroscopy Bandra
   - groin pain in athletes
   - orthopedic sports surgeon Mumbai
-draft: true
 ---
 
 If you have been handed an X-ray or MRI report mentioning **"Femoroacetabular Impingement (FAI)"**, you have likely encountered two unfamiliar mechanical terms: **CAM** and **Pincer**. Patients frequently search for _"CAM vs. FAI"_ or wonder whether CAM and Pincer are two separate diseases—when in fact, both are specific bony shape variations that cause **Femoroacetabular Impingement**. [1, 2]

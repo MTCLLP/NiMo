@@ -3,8 +3,8 @@ title: "ACL Tear Diagnosis: Physical Tests, MRI Grading & What Your Report Means
 author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Knee Surgery
-date: "2026-12-22"
-draft: false
+date: "2026-12-27"
+draft: true
 description: Twisted your knee and worried about an ACL tear? Learn how orthopaedic surgeons diagnose ACL tears using Lachman & Pivot-Shift tests, X-ray Segond signs, and MRI grading.
 image: /blog/acl-tear-diagnosis-mri.webp
 imageAlt: Clinical knee examination and MRI sagittal slice showing torn anterior cruciate ligament fibres and bone bruising
@@ -22,7 +22,6 @@ tags:
   - ACL specialist Bandra
   - ligament reconstruction Mumbai
   - orthopedic sports surgeon Mumbai
-draft: true
 ---
 
 When an athlete plants their foot on a football pitch, lands awkwardly from a badminton smash, or twists during a basketball rebound, a sudden internal **"pop"** followed by rapid knee swelling leaves one urgent question hanging in the air: _Did I just tear my ACL?_ [1]
