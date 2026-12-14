@@ -49,6 +49,7 @@ useSchemaOrg([
       "https://www.instagram.com/dr_sportho/",
       "https://www.youtube.com/@dr_sportho",
       "https://www.researchgate.net/profile/Nihar-Modi-3",
+      "https://pubmed.ncbi.nlm.nih.gov/?term=Modi+N&cauthor_id=34790611",
     ],
   }),
 ]);
@@ -356,17 +357,30 @@ const hobbies = [
                     </div>
                   </div>
                 </div>
-                <a
-                  href="https://www.researchgate.net/profile/Nihar-Modi-3"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="inline-flex items-center gap-2 text-xs font-semibold text-primary hover:text-primary/80 bg-white border border-slate-200 px-4 py-2 rounded-lg shadow-2xs hover:shadow-xs transition-all whitespace-nowrap self-stretch sm:self-auto justify-center"
-                >
-                  <span>View on ResearchGate</span>
-                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                  </svg>
-                </a>
+                <div class="flex flex-wrap items-center gap-2.5 w-full sm:w-auto">
+                  <a
+                    href="https://www.researchgate.net/profile/Nihar-Modi-3"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 text-xs font-semibold text-primary hover:text-primary/80 bg-white border border-slate-200 px-4 py-2 rounded-lg shadow-2xs hover:shadow-xs transition-all whitespace-nowrap flex-1 sm:flex-initial justify-center"
+                  >
+                    <span>View on ResearchGate</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://pubmed.ncbi.nlm.nih.gov/?term=Modi+N&cauthor_id=34790611"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 text-xs font-semibold text-primary hover:text-primary/80 bg-white border border-slate-200 px-4 py-2 rounded-lg shadow-2xs hover:shadow-xs transition-all whitespace-nowrap flex-1 sm:flex-initial justify-center"
+                  >
+                    <span>View on PubMed</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                    </svg>
+                  </a>
+                </div>
               </div>
             </div>
 
