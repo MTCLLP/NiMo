@@ -4,7 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: "2026-12-15"
-draft: true
+draft: false
 description: Confused between CAM and Pincer Femoroacetabular Impingement (FAI)? Compare ball vs socket anatomy, alpha angle X-ray measurements, cartilage wear patterns, and hip arthroscopy.
 image: /blog/cam-vs-pincer-fai-hip.webp
 imageAlt: Anatomical comparison of CAM femoral bump impingement vs Pincer acetabular overcoverage in the hip joint
