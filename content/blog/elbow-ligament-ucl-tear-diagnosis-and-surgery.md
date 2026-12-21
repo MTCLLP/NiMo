@@ -4,7 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Sports Medicine
 date: "2026-12-19"
-draft: true
+draft: false
 description: Inner elbow pain when throwing, bowling, or serving? Learn how elbow UCL tears are diagnosed, when physiotherapy works, and how UCL repair vs Tommy John reconstruction restores stability.
 image: /blog/elbow-ucl-ligament-tear.webp
 imageAlt: Anatomical diagram of the medial ulnar collateral ligament of the elbow and valgus stress in throwing athletes
