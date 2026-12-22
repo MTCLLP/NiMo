@@ -5,6 +5,10 @@ useHead({
   title: 'Gallery - Dr. Nihar Modi Orthopaedics',
   meta: [
     {
+      name: 'robots',
+      content: 'noindex, follow'
+    },
+    {
       name: 'description',
       content: 'View the gallery of Dr. Nihar Modi\'s orthopedic practice in Mumbai. See our clinic facilities in Bandra and Khar, and glimpses of our patient care.'
     }

@@ -10,8 +10,8 @@ image: /blog/myths-about-orthopaedic-surgery.webp
 imageAlt: Common myths and facts about modern orthopaedic surgery and joint replacement
 readTime: 11 min read
 seo:
-  title: "Common Myths About Orthopaedic Surgery Debunked: Facts vs Fiction"
-  description: Debunking 8 common myths about orthopaedic surgery with clinical evidence. Learn why joint replacements last 25+ years, why surgery isn't always the first choice, and more.
+  title: "8 Common Orthopedic Myths & Misconceptions Debunked by Science"
+  description: "Separating orthopedic surgery facts from fiction: how long joint replacements actually last, when keyhole arthroscopy works, and why surgery isn't always first-line."
 slug: myths-about-orthopaedic-surgery
 tags:
   - orthopaedic surgery myths

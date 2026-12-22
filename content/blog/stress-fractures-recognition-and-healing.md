@@ -10,8 +10,8 @@ image: /blog/stress-fractures-recognition-healing.webp
 imageAlt: Medical illustration comparing diffuse shin splints vs focal tibial stress fracture and MRI Fredericson bone stress grading
 readTime: 11 min read
 seo:
-  title: 'Stress Fractures: Symptoms, Shin Splints vs Stress Crack & Healing'
-  description: Suspect a shin, foot, or hip stress fracture? Dr. Nihar Modi explains red-flag symptoms, high-risk vs low-risk sites, MRI grading, and safe return to running.
+  title: 'Stress Fracture vs Shin Splints: 5 Warning Signs & Healing Timeline'
+  description: 'Pinpoint shin or foot pain when running? Compare stress fractures vs shin splints, why X-rays miss early cracks, MRI grades (1–4b), and 4–12 week healing timelines.'
 slug: stress-fractures-recognition-and-healing
 tags:
   - stress fracture symptoms

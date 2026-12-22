@@ -10,8 +10,8 @@ image: /blog/post-surgery-rehab-timeline-knee.webp
 imageAlt: Rehabilitation recovery timeline and physical therapy exercise protocol following knee surgery
 readTime: 13 min read
 seo:
-  title: "Knee Surgery Rehab Timeline: Recovery Stages for ACL, Meniscus & Replacement"
-  description: "Stage-by-stage knee surgery rehabilitation guide by Dr. Nihar Modi. Learn recovery milestones, weight-bearing rules, exercises, and return-to-sport testing."
+  title: "Knee Surgery Recovery Timeline: Week-by-Week Walking & Sport Guide"
+  description: "When can you walk, climb stairs, or run after ACL, meniscus, or knee replacement surgery? Week-by-week milestones, brace rules, and objective return-to-sport tests."
 slug: post-surgery-rehab-timeline-knee
 tags:
   - knee surgery rehab timeline

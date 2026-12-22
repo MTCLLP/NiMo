@@ -10,8 +10,8 @@ image: /blog/patellofemoral-pain-syndrome-runners-knee.webp
 imageAlt: Athlete holding knee illustrating anterior patellofemoral knee pain and runner's knee anatomy
 readTime: 12 min read
 seo:
-  title: "Patellofemoral Pain Syndrome (Runner’s Knee): Symptoms & Rehab"
-  description: Comprehensive medical guide to Patellofemoral Pain Syndrome (Runner’s Knee). Learn causes, diagnosis, hip-knee strengthening exercises, and recovery timelines.
+  title: "Runner's Knee (PFPS): Why Stairs Hurt, 4-Week Rehab & Recovery"
+  description: "Front knee pain on stairs, squats, or running? Learn how hip-knee biomechanics cause Patellofemoral Pain Syndrome and the targeted exercises that resolve it."
 slug: patellofemoral-pain-syndrome-runners-knee
 tags:
   - runners knee

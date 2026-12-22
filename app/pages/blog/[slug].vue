@@ -79,14 +79,18 @@ useHead({
       type: 'application/ld+json',
       innerHTML: post.value ? JSON.stringify({
         '@context': 'https://schema.org',
-        '@type': 'Article',
+        '@type': ['Article', 'MedicalWebPage'],
         headline: post.value.title,
         description: post.value.description,
         author: {
           '@type': 'Person',
           name: post.value.author,
           jobTitle: post.value.authorTitle,
-          url: 'https://drniharmodi.com/about'
+          url: 'https://drniharmodi.com/about',
+          sameAs: [
+            'https://www.researchgate.net/profile/Nihar-Modi-3',
+            'https://pubmed.ncbi.nlm.nih.gov/?term=Modi+N&cauthor_id=34790611'
+          ]
         },
         publisher: {
           '@type': 'Organization',

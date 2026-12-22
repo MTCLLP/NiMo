@@ -1,118 +1,139 @@
 Country,Clicks,Impressions,CTR,Position
-India,123,2819,4.36%,9.25
-United States,8,952,0.84%,11.46
-United Kingdom,8,195,4.1%,16.38
-Australia,4,111,3.6%,15.14
-Canada,2,146,1.37%,10.77
-Spain,2,34,5.88%,6.03
-Belgium,2,21,9.52%,5.62
-Austria,2,13,15.38%,9.62
-Brazil,1,73,1.37%,14.66
-Germany,1,44,2.27%,4.43
-Netherlands,1,32,3.12%,5.47
-United Arab Emirates,1,20,5%,7.45
-Kenya,1,17,5.88%,10.18
-Saudi Arabia,1,9,11.11%,19.11
-Chile,1,8,12.5%,7.25
-Kuwait,1,4,25%,3.75
-Bahrain,1,2,50%,3
-Singapore,0,92,0%,19.91
-Ireland,0,29,0%,7.48
-Bangladesh,0,24,0%,15.92
-New Zealand,0,23,0%,9.17
-Pakistan,0,22,0%,13.09
-Russia,0,20,0%,13.4
-France,0,19,0%,7.32
-Indonesia,0,18,0%,11.11
-Argentina,0,17,0%,14.29
-South Africa,0,17,0%,18.18
-Denmark,0,16,0%,5.06
-Egypt,0,16,0%,6.69
-Italy,0,16,0%,7
-Malaysia,0,15,0%,5.73
-Poland,0,15,0%,6.33
-Vietnam,0,15,0%,26.8
-Hong Kong,0,14,0%,10.79
-Ukraine,0,14,0%,14.64
-Japan,0,12,0%,5.83
-Mexico,0,11,0%,5.73
-Philippines,0,11,0%,10
-Sweden,0,10,0%,5.2
-Turkey,0,10,0%,6.6
-South Korea,0,10,0%,7.2
-Nepal,0,10,0%,27
-Finland,0,9,0%,3.78
-Greece,0,8,0%,3.5
-Switzerland,0,8,0%,5.62
-Croatia,0,8,0%,6.25
-Lebanon,0,7,0%,3.86
-Iraq,0,7,0%,6.86
-Czechia,0,7,0%,7.43
-China,0,6,0%,4.83
-Thailand,0,6,0%,5.83
-Peru,0,6,0%,7.67
-Morocco,0,6,0%,9.83
-Israel,0,6,0%,21.17
-Kazakhstan,0,6,0%,33.83
-Taiwan,0,5,0%,3.4
-Oman,0,5,0%,3.8
-Hungary,0,5,0%,4
-Portugal,0,5,0%,4.4
-Colombia,0,5,0%,19.6
-Nigeria,0,4,0%,5.25
-Palestine,0,4,0%,5.5
-Norway,0,4,0%,8
+India,113,3481,3.25%,10.77
+United States,13,2550,0.51%,10.02
+United Kingdom,10,386,2.59%,14.93
+Canada,3,326,0.92%,9.87
+Australia,3,221,1.36%,11.49
+Austria,3,29,10.34%,6.24
+Spain,2,63,3.17%,4.79
+Belgium,2,35,5.71%,5.51
+Brazil,1,211,0.47%,13.37
+Singapore,1,175,0.57%,19.63
+Germany,1,85,1.18%,4.74
+Netherlands,1,57,1.75%,4.67
+United Arab Emirates,1,50,2%,13.16
+Chile,1,33,3.03%,10.39
+Saudi Arabia,1,32,3.12%,10.66
+Kenya,1,28,3.57%,10.39
+South Korea,1,22,4.55%,5.86
+Czechia,1,15,6.67%,6.93
+Norway,1,13,7.69%,17.62
+Kuwait,1,10,10%,13.6
+Bahrain,1,3,33.33%,11.33
+Argentina,0,60,0%,14.5
+Mexico,0,57,0%,9.33
+Bangladesh,0,57,0%,18.68
+New Zealand,0,53,0%,8.62
+Ireland,0,51,0%,6.33
+Pakistan,0,49,0%,18.49
+Malaysia,0,46,0%,5.2
+Vietnam,0,43,0%,20.21
+Indonesia,0,41,0%,10.59
+Philippines,0,39,0%,10.59
+France,0,38,0%,4.79
+Poland,0,37,0%,4.14
+Ukraine,0,36,0%,10.89
+Egypt,0,35,0%,10.17
+South Africa,0,35,0%,14.86
+Russia,0,34,0%,15.38
+Colombia,0,32,0%,14.81
+Italy,0,30,0%,5.27
+Switzerland,0,29,0%,5.24
+Hong Kong,0,29,0%,8.76
+Japan,0,26,0%,5.96
+Denmark,0,24,0%,4.67
+China,0,21,0%,6.1
+Morocco,0,21,0%,23.38
+Thailand,0,19,0%,11.79
+Turkey,0,18,0%,7.5
+Nepal,0,17,0%,20.35
+Ecuador,0,16,0%,14.81
+Finland,0,15,0%,3.67
+Greece,0,15,0%,4.4
+Taiwan,0,15,0%,4.93
+Israel,0,15,0%,12.53
+Sweden,0,14,0%,5.71
+Venezuela,0,13,0%,23.77
+Portugal,0,12,0%,4.17
+Croatia,0,12,0%,5.08
+Peru,0,12,0%,7.17
+Lebanon,0,11,0%,4.36
+Iraq,0,11,0%,7.09
+Kazakhstan,0,11,0%,22.18
+Nigeria,0,10,0%,5.2
+Oman,0,9,0%,6.56
+Romania,0,8,0%,5.5
+Ethiopia,0,8,0%,8
+Dominican Republic,0,8,0%,8.12
+Latvia,0,7,0%,3
+Jamaica,0,7,0%,4.71
+Tanzania,0,7,0%,16.71
+Lithuania,0,7,0%,17.86
+Hungary,0,6,0%,4.33
+Palestine,0,6,0%,5
+Qatar,0,6,0%,8.83
+Bulgaria,0,6,0%,16
+Tunisia,0,6,0%,22.5
+Serbia,0,5,0%,6.4
+Slovenia,0,5,0%,7.4
+Ghana,0,5,0%,7.6
+Sri Lanka,0,5,0%,7.8
+Uruguay,0,5,0%,11.6
+Cyprus,0,5,0%,15.2
+Algeria,0,5,0%,15.2
+Belarus,0,5,0%,16
+Syria,0,4,0%,4.75
+Jordan,0,4,0%,6.25
 Mauritius,0,4,0%,8.5
-Belarus,0,4,0%,8.75
-Romania,0,4,0%,9.25
-Serbia,0,4,0%,9.25
-Ecuador,0,4,0%,27.75
-Venezuela,0,4,0%,34.25
-Latvia,0,3,0%,1
-Bulgaria,0,3,0%,1.67
+Guatemala,0,4,0%,9.5
+Cambodia,0,4,0%,14.25
+Cameroon,0,4,0%,20.25
+Azerbaijan,0,4,0%,32.25
+Malta,0,3,0%,2.67
 Botswana,0,3,0%,3.67
-Syria,0,3,0%,5
-Jordan,0,3,0%,5.33
-Uruguay,0,3,0%,6.67
+Iceland,0,3,0%,3.67
+Slovakia,0,3,0%,6.33
+Costa Rica,0,3,0%,6.67
+Kyrgyzstan,0,3,0%,7
 Rwanda,0,3,0%,7
-Qatar,0,3,0%,8.33
-Slovenia,0,2,0%,1.5
-Tanzania,0,2,0%,3
-Jamaica,0,2,0%,5
-Lithuania,0,2,0%,6.5
-Ethiopia,0,2,0%,8
-Paraguay,0,2,0%,8
-Algeria,0,2,0%,8.5
+Iran,0,3,0%,7.33
+Paraguay,0,3,0%,7.67
+Estonia,0,3,0%,11
+Puerto Rico,0,3,0%,11.67
+Bolivia,0,3,0%,44
+Maldives,0,2,0%,3
+Panama,0,2,0%,3
+Libya,0,2,0%,4
+Somalia,0,2,0%,5.5
+Afghanistan,0,2,0%,6
+Armenia,0,2,0%,7
+Zimbabwe,0,2,0%,9
 Uganda,0,2,0%,9.5
-Guatemala,0,2,0%,15.5
+Congo - Kinshasa,0,2,0%,15.5
+Trinidad & Tobago,0,2,0%,18.5
+Senegal,0,2,0%,31
+Georgia,0,2,0%,46
+Andorra,0,1,0%,1
 Myanmar (Burma),0,1,0%,1
 Seychelles,0,1,0%,1
-Afghanistan,0,1,0%,3
-Libya,0,1,0%,3
-Senegal,0,1,0%,5
-Slovakia,0,1,0%,5
+Guernsey,0,1,0%,2
+Moldova,0,1,0%,3
 Brunei,0,1,0%,6
-Congo - Kinshasa,0,1,0%,6
-Ghana,0,1,0%,6
+Macedonia,0,1,0%,6
 Turks & Caicos Islands,0,1,0%,6
-Azerbaijan,0,1,0%,7
-Cyprus,0,1,0%,7
-Estonia,0,1,0%,8
+Guyana,0,1,0%,8
 Mongolia,0,1,0%,8
 Kosovo,0,1,0%,8
-Costa Rica,0,1,0%,9
-Georgia,0,1,0%,9
 Honduras,0,1,0%,9
-Zimbabwe,0,1,0%,9
-Kyrgyzstan,0,1,0%,11
+Yemen,0,1,0%,10
+Zambia,0,1,0%,10
 Luxembourg,0,1,0%,11
 Angola,0,1,0%,18
-Puerto Rico,0,1,0%,20
-Dominican Republic,0,1,0%,22
+Uzbekistan,0,1,0%,19
 Cape Verde,0,1,0%,23
+Togo,0,1,0%,23
 Unknown Region,0,1,0%,23
 Burkina Faso,0,1,0%,24
-Cambodia,0,1,0%,30
-Trinidad & Tobago,0,1,0%,35
+Haiti,0,1,0%,27
 Cayman Islands,0,1,0%,42
-Bolivia,0,1,0%,43
+Gabon,0,1,0%,80
