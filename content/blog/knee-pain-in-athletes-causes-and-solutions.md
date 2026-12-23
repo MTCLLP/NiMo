@@ -4,7 +4,7 @@ author: Dr. Nihar Modi
 authorTitle: MS Orthopaedics, DNB, MNAMS, MRCS (England) | AOA Fellow | Sports Medicine & Joint Replacement Surgeon, Mumbai
 category: Knee Surgery
 date: "2026-12-23"
-draft: true
+draft: false
 description: Experiencing knee pain from running, football, gym squats, or racquet sports? Map your symptoms by exact knee zone and explore modern non-surgical and keyhole solutions.
 image: /blog/knee-pain-in-athletes-causes-solutions.webp
 imageAlt: Anatomical quadrant guide to athletic knee pain comparing anterior, medial, lateral, and deep ligamentous causes
