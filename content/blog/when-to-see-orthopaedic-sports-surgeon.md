@@ -99,7 +99,7 @@ No, and this is an important point to understand. Most conditions seen in a spor
 
 Surgery is considered only when conservative management has not achieved the desired result, or when the nature of the injury makes surgical treatment the clearly superior option, such as a complete ACL tear in a young, active patient, or a displaced bucket-handle meniscus tear causing locking.
 
-An orthopaedic sports surgeon's role is to guide you toward the best outcome for your specific situation, which often does not involve surgery at all.
+An [orthopaedic sports surgeon](/blog/orthopedic-doctor-vs-sports-orthopedic-surgeon)'s role is to guide you toward the best outcome for your specific situation, which often does not involve surgery at all.
 
 ---
 

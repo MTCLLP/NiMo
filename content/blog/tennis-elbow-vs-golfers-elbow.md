@@ -120,7 +120,7 @@ Not all elbow pain stems from epicondylitis. In our clinical evaluation at our [
 
 1. **Radial Tunnel Syndrome:** Compression of the posterior interosseous nerve (PIN). The pain is located about 3–4 cm distal to the lateral epicondyle in the supinator muscle belly and is often mistaken for recalcitrant tennis elbow. [7]
 2. **Cervical Radiculopathy (Pinched Nerve in Neck):** Herniated discs at C5-C6 or C6-C7 can radiate pain down the arm to the lateral or medial elbow. A focused neck examination and Spurling's test differentiate spinal origins.
-3. **Ulnar Collateral Ligament (UCL) Sprain:** In throwing athletes, inner elbow pain often results from attenuation or tearing of the anterior bundle of the UCL rather than pure golfer's elbow. [8]
+3. **[Ulnar Collateral Ligament (UCL) Sprain](/blog/elbow-ligament-ucl-tear-diagnosis-and-surgery):** In throwing athletes, inner elbow pain often results from attenuation or tearing of the anterior bundle of the UCL rather than pure golfer's elbow. [8]
 4. **Intra-articular Loose Bodies or Osteochondritis Dissecans (OCD):** Clicking, locking, or inability to fully straighten the arm suggests joint cartilage pathology that may require [arthroscopic investigation](/procedures/arthroscopy-surgeon-mumbai).
 
 ---

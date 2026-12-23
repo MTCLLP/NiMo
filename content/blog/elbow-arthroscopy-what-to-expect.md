@@ -34,6 +34,9 @@ However, because the elbow is a tightly constrained joint surrounded by critical
 
 ## What Is Elbow Arthroscopy?
 
+*(If you are specifically exploring [elbow arthritis conservative care and surgery](/blog/elbow-arthritis-conservative-care-and-surgery), see our dedicated guide.)*
+
+
 Arthroscopy comes from the Greek words *arthro* (joint) and *skopein* (to look). In elbow arthroscopy, the surgeon introduces a narrow camera (typically 2.7 mm or 4.0 mm in diameter) through 4 mm incisions called **portals**. [3]
 
 ```text

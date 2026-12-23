@@ -39,6 +39,9 @@ Because the knee must be both stable and highly mobile, allowing bending, straig
 
 ## The Most Common Sports Knee Injuries
 
+For an anatomical quadrant map of [knee pain in athletes](/blog/knee-pain-in-athletes-causes-and-solutions), explore our symptom-localization guide.
+
+
 ### 1. ACL Tear (Anterior Cruciate Ligament)
 
 The ACL is one of the four ligaments that stabilise the knee. It prevents the shin bone from sliding too far forward relative to the thigh bone and controls rotational movements.

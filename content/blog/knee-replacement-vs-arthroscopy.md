@@ -129,7 +129,7 @@ Discover more about modern implant technologies and surgical protocols at our [j
 
 ## The Critical Clinical Dilemma: "Can Arthroscopy Clean Out My Arthritis?"
 
-This is one of the most frequent misconceptions encountered in orthopaedic outpatient clinics:
+This is one of the [most frequent misconceptions](/blog/myths-about-orthopaedic-surgery) encountered in orthopaedic outpatient clinics:
 
 > *"Doctor, my X-ray shows arthritis, but I don't want a knee replacement. Can't you just go in with keyhole surgery, scrape away the rough edges, and flush the joint clean?"*
 

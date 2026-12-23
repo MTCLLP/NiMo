@@ -59,6 +59,8 @@ FAI occurs in three primary morphological patterns:
 
 In Cam morphology, the femoral head is not completely round. Instead, an extra bony prominence or "bump" develops at the femoral head-neck junction. When the hip is flexed and rotated internally, this aspherical bump drives like a cam into the acetabular rim, shearing the labrum off the underlying bone and damaging the adjacent articular cartilage. [5] Cam lesions are particularly prevalent in athletes who engage in intense competitive sports (such as football, ice hockey, and basketball) during their adolescent growth spurts. [6]
 
+See our dedicated comparison of [CAM vs. Pincer hip impingement (FAI)](/blog/cam-vs-pincer-hip-impingement-fai).
+
 ### 2. Pincer Impingement
 
 In Pincer morphology, the abnormality lies on the acetabulum side. The socket provides excessive coverage over the femoral head either globally (such as in acetabular retroversion or profunda) or focally along the anterior-superior rim. During normal movement, the socket rim pinches the labrum against the femoral neck like a nutcracker. [5]

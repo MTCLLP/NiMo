@@ -100,7 +100,7 @@ A skilled orthopaedic surgeon can often make a provisional diagnosis of an ACL t
 
 ### MRI Scan
 
-An MRI (Magnetic Resonance Imaging) scan is the definitive investigation. It provides detailed images of the soft tissue structures inside the knee, confirming the ACL injury, assessing whether it is a partial or complete tear, and identifying any associated injuries to the menisci or other ligaments, which are present in a significant proportion of ACL injuries.  [6]
+For a detailed breakdown of bedside tests and MRI report grading, see our [ACL tear diagnosis and MRI guide](/blog/acl-tear-diagnosis-tests-and-mri-guide). An MRI (Magnetic Resonance Imaging) scan is the definitive investigation. It provides detailed images of the soft tissue structures inside the knee, confirming the ACL injury, assessing whether it is a partial or complete tear, and identifying any associated injuries to the menisci or other ligaments, which are present in a significant proportion of ACL injuries.  [6]
 
 ---
 

@@ -65,7 +65,7 @@ The most common cause is a force applied to the arm when it is raised and rotate
 
 When the shoulder dislocates, more than just the joint surfaces are affected. The surrounding structures are commonly damaged at the same time:
 
-- **Bankart lesion:** A tear of the labrum, the cartilage ring around the socket that deepens it and provides stability. This is the most common associated injury, seen in up to 85% of first-time dislocations. [2]
+- **[Bankart lesion](/blog/shoulder-labrum-repair-guide):** A tear of the labrum, the cartilage ring around the socket that deepens it and provides stability. This is the most common associated injury, seen in up to 85% of first-time dislocations. [2]
 - **Hill-Sachs lesion:** A dent or compression fracture on the back of the ball of the shoulder where it impacts the socket rim.
 - **Rotator cuff tear:** More common in dislocations that occur in older patients (over 40 years).
 - **Nerve injury:** The axillary nerve, which runs close to the shoulder joint, can be stretched during a dislocation, causing temporary numbness over the outer upper arm.
